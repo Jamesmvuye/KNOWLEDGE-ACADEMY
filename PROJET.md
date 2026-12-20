@@ -722,7 +722,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 
 **Points en suspens :**
 - Toutes les décisions de la section 10.
-- Le dossier `ACADEMY` est dans un dépôt git qui couvre tout `C:/Users/James` : créer un dépôt dédié en Phase 1.
+- ✅ Dépôt git dédié créé dans `ACADEMY` et poussé sur GitHub (`Jamesmvuye/KNOWLEDGE-ACADEMY`), avec un `.gitignore` qui exclut les secrets (`.env*`).
 
 ---
 
@@ -734,7 +734,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 |---|---|---|
 | Q1 | Identité visuelle | **Décision (consigne) :** cuivre / orange chaud + bleu nuit, fonds clairs, logo texte provisoire. Palette proposée en §5.7, à valider. |
 | Q2 | Nom de domaine | **Ouvert.** Nécessaire pour Resend (Phase 3) et la mise en ligne. |
-| Q3 | Dépôt git, GitHub privé ou public | **Ouvert.** |
+| Q3 | Dépôt git, GitHub privé ou public | **Décision (2026-12-20) :** dépôt dédié dans `ACADEMY`, publié sur GitHub : `Jamesmvuye/KNOWLEDGE-ACADEMY`, branche `main`. |
 | Q4 | Prix publics ou sur devis ; unité de vente | **Ouvert.** Sans réponse : montants « à confirmer » et « Tarif sur devis ». |
 | Q5 | Taux USD → CDF | **Décision (consigne) :** modifiable par l'admin. Valeur initiale à fournir. |
 | Q6 | Rédaction des textes, photos | **Ouvert.** Textes provisoires rédigés par le développeur. |
@@ -769,7 +769,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 |---|---|
 | D1.1 | Liens du menu vers des pages pas encore créées : page 404 aux couleurs du site avec WhatsApp. |
 | D1.2 | Vitest minimal dès la Phase 1, Playwright en Phase 9. |
-| D1.3 | Dépôt git dédié dans `ACADEMY`, branche par phase, commit en fin de phase, pas de publication sur GitHub sans accord. |
+| D1.3 | ✅ Dépôt créé et poussé sur `github.com/Jamesmvuye/KNOWLEDGE-ACADEMY` (2026-12-20). Reste à valider : une branche par phase, commit en fin de phase. |
 | D1.4 | Police Inter (environ 30 Ko). |
 | D2.1 | Formulaires de la Phase 2 → WhatsApp prérempli (enregistrement en base en Phase 3). |
 | D2.2 | Tarifs « à confirmer » tant que la grille n'est pas fournie. |
