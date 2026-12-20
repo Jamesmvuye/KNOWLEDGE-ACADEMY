@@ -1,0 +1,28 @@
+# Dépendances
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Variables d'environnement (secrets) : seul .env.example est versionné
+.env
+.env.*
+!.env.example
+
+# Supabase
+supabase/.temp/
+supabase/.branches/
+
+# Tests
+coverage/
+playwright-report/
+test-results/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
