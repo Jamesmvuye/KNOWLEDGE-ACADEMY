@@ -1,0 +1,166 @@
+{
+  "Metadata": {
+    "title": "Knowledge Academy — Formations à Lubumbashi",
+    "description": "Cours de langues, bureautique et logiciels d'analyse de données à domicile, au bureau ou en ligne, à Lubumbashi."
+  },
+  "Common": {
+    "skipToContent": "Aller au contenu",
+    "toBeCompleted": "[à compléter]"
+  },
+  "Contact": {
+    "whatsappDefault": "Bonjour Knowledge Academy, je souhaite des informations sur vos formations."
+  },
+  "Nav": {
+    "home": "Accueil",
+    "courses": "Formations",
+    "companies": "Entreprises",
+    "students": "Élèves",
+    "placementTest": "Test de niveau",
+    "about": "À propos",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "book": "Réserver",
+    "designSystem": "Design system"
+  },
+  "Header": {
+    "mainNav": "Navigation principale",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "menuTitle": "Menu",
+    "call": "Appeler Knowledge Academy",
+    "homeLink": "Knowledge Academy, retour à l'accueil"
+  },
+  "LanguageSwitcher": {
+    "label": "Langue",
+    "fr": "Français",
+    "en": "English"
+  },
+  "Footer": {
+    "tagline": "Formations à domicile, au bureau et en ligne, en individuel ou en groupe.",
+    "contactTitle": "Contact",
+    "location": "Lubumbashi, Haut-Katanga, RDC",
+    "phone": "Téléphone",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail",
+    "zonesTitle": "Communes desservies",
+    "socialTitle": "Réseaux sociaux",
+    "socialSoon": "Bientôt disponibles",
+    "rights": "© {year} Knowledge Academy. Tous droits réservés."
+  },
+  "Floating": {
+    "whatsapp": "Écrire à Knowledge Academy sur WhatsApp",
+    "call": "Appeler Knowledge Academy",
+    "message": "Bonjour Knowledge Academy, je vous contacte depuis la page « {page} » de votre site. "
+  },
+  "Home": {
+    "eyebrow": "Lubumbashi · Haut-Katanga",
+    "title": "Apprenez chez vous, au bureau ou en ligne, à Lubumbashi",
+    "subtitle": "Langues, bureautique et logiciels d'analyse de données, avec des formateurs qui se déplacent dans votre commune.",
+    "ctaBook": "Réserver une formation",
+    "ctaWhatsApp": "Discuter sur WhatsApp",
+    "domainsTitle": "Nos domaines",
+    "domains": {
+      "languages": "Langues",
+      "languagesText": "Anglais, espagnol, allemand et chinois, de débutant à avancé.",
+      "office": "Bureautique",
+      "officeText": "Ordinateur, Word, Excel, PowerPoint, Outlook et Google Workspace.",
+      "data": "Analyse de données",
+      "dataText": "Excel avancé, Power BI, SPSS, Stata, R, Python, KoboToolbox, QGIS…"
+    },
+    "notice": "Le site complet arrive très bientôt. En attendant, contactez-nous au <phone>{number}</phone> ou sur WhatsApp."
+  },
+  "Badges": {
+    "domain": {
+      "languages": "Langues",
+      "office": "Bureautique",
+      "data": "Analyse de données"
+    },
+    "mode": {
+      "home": "À domicile",
+      "office": "Au bureau",
+      "online": "En ligne"
+    },
+    "format": {
+      "individual": "Individuel",
+      "group": "Groupe"
+    }
+  },
+  "NotFound": {
+    "metaTitle": "Page introuvable",
+    "title": "Cette page n'existe pas encore",
+    "text": "Plusieurs rubriques du site sont en préparation. Revenez bientôt, ou écrivez-nous : nous répondons rapidement sur WhatsApp.",
+    "home": "Retour à l'accueil",
+    "whatsapp": "Écrire sur WhatsApp",
+    "whatsappMessage": "Bonjour Knowledge Academy, je cherchais une page de votre site qui n'est pas encore disponible. "
+  },
+  "Pages": {
+    "home": "Accueil",
+    "courses": "Formations",
+    "companies": "Entreprises",
+    "students": "Élèves",
+    "placementTest": "Test de niveau",
+    "about": "À propos",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "book": "Réserver",
+    "designSystem": "Design system",
+    "other": "Site web"
+  },
+  "DesignSystem": {
+    "metaTitle": "Design system",
+    "title": "Design system",
+    "intro": "Composants et couleurs de Knowledge Academy. Page interne, non indexée.",
+    "colors": "Couleurs",
+    "contrast": "Contraste {ratio}:1",
+    "typography": "Typographie",
+    "sampleHeading1": "Titre de page (H1)",
+    "sampleHeading2": "Titre de section (H2)",
+    "sampleHeading3": "Sous-titre (H3)",
+    "sampleBody": "Texte courant en 16 px : lisible sur un petit écran Android, même en plein soleil.",
+    "sampleMuted": "Texte secondaire pour les informations complémentaires.",
+    "buttons": "Boutons",
+    "primary": "Principal",
+    "secondary": "Secondaire",
+    "outline": "Contour",
+    "ghost": "Discret",
+    "link": "Lien",
+    "destructive": "Danger",
+    "disabled": "Désactivé",
+    "small": "Petit",
+    "large": "Grand",
+    "badges": "Badges",
+    "domainBadges": "Domaines",
+    "levelBadges": "Niveaux",
+    "formatBadges": "Formats",
+    "cards": "Cartes",
+    "cardTitle": "Anglais général",
+    "cardDescription": "De A1 à C2, à domicile ou en ligne.",
+    "cardBody": "Exemple de carte de formation. Les vraies cartes arrivent en Phase 2.",
+    "cardAction": "Voir la formation",
+    "forms": "Champs de formulaire",
+    "nameLabel": "Nom complet",
+    "namePlaceholder": "Ex. : Marie Kabila",
+    "phoneLabel": "Téléphone / WhatsApp",
+    "phonePlaceholder": "+243 9xx xxx xxx",
+    "phoneError": "Numéro invalide : saisissez un numéro congolais.",
+    "communeLabel": "Commune",
+    "communePlaceholder": "Choisir une commune",
+    "landmarkLabel": "Point de repère",
+    "landmarkPlaceholder": "Ex. : en face de l'église, près du marché…",
+    "modeLabel": "Format souhaité",
+    "consentLabel": "J'accepte d'être recontacté par Knowledge Academy",
+    "dialogs": "Modales et notifications",
+    "openDialog": "Ouvrir une modale",
+    "dialogTitle": "Confirmer la demande",
+    "dialogDescription": "Exemple de modale. L'agence vous contactera pour confirmer.",
+    "dialogConfirm": "Confirmer",
+    "dialogCancel": "Annuler",
+    "showToast": "Afficher une notification",
+    "toastSuccess": "Demande envoyée",
+    "toastSuccessText": "Nous vous contactons rapidement.",
+    "showErrorToast": "Notification d'erreur",
+    "toastError": "Une erreur est survenue",
+    "toastErrorText": "Vérifiez votre connexion et réessayez.",
+    "logo": "Logo provisoire"
+  }
+}

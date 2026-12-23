@@ -1,10 +1,10 @@
 # PROJET.md — Plateforme web Knowledge Academy
 
 > Document de référence du projet. **À relire au début de chaque phase** et **à mettre à jour à la fin de chaque phase** (section « Journal des phases »).
-> Dernière mise à jour : 2026-12-20 (cadrage des phases 1 à 9).
+> Dernière mise à jour : 2026-12-23 (fin de la Phase 1).
 
-> **État actuel : les 9 phases sont cadrées, aucune n'est validée ni construite.**
-> Le dossier ne contient que ce fichier. Prochaine étape : valider les décisions de la [section 10](#10-questions-et-décisions-en-attente), puis lancer la Phase 1.
+> **État actuel : Phase 1 terminée** (initialisation, design system, layout, FR/EN, PWA de base).
+> Phases 2 à 9 : cadrées, en attente de validation. Prochaine étape : valider le plan de la Phase 2 (décisions D2.x de la [section 10](#10-questions-et-décisions-en-attente)).
 
 ---
 
@@ -97,7 +97,7 @@ Tout est gratuit au démarrage. Versions stables relevées le 2026-12-20.
 
 | Brique | Choix | Notes |
 |---|---|---|
-| Framework | **Next.js 16.5** (App Router, Turbopack) + **TypeScript** | Server Components par défaut. Le middleware s'appelle `proxy.ts` depuis Next 16. |
+| Framework | **Next.js 16.5** (App Router, Turbopack) + **TypeScript** | Server Components par défaut. Le middleware s'appelle `proxy.ts` depuis Next 16. `cacheComponents` désactivé (incompatible avec next-intl pour l'instant). |
 | UI | **Tailwind CSS 4.3** + **shadcn/ui 4.24** + lucide-react + sonner (toasts) | Tailwind 4 se configure dans le CSS (pas de `tailwind.config`). |
 | Police | Inter via `next/font` (auto-hébergée, sous-ensemble latin) | Décision D1.4. |
 | Internationalisation | **next-intl 4.17** | `/` = FR, `/en` = EN, URL traduites, pas de détection automatique de la langue du navigateur. |
@@ -515,7 +515,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 
 | Phase | Titre | Statut |
 |---|---|---|
-| 1 | Initialisation et design system | Plan présenté, **en attente de validation** |
+| 1 | Initialisation et design system | ✅ **Terminée** (2026-12-23) |
 | 2 | Site vitrine public | Plan présenté, **en attente de validation** |
 | 3 | Base de données et authentification | Schéma présenté, **en attente de validation** |
 | 4 | Test de niveau et réservation | Parcours présenté, **en attente de validation** |
@@ -724,6 +724,61 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 - Toutes les décisions de la section 10.
 - ✅ Dépôt git dédié créé dans `ACADEMY` et poussé sur GitHub (`Jamesmvuye/KNOWLEDGE-ACADEMY`), avec un `.gitignore` qui exclut les secrets (`.env*`).
 
+### Phase 1 — Initialisation et design system (2026-12-21 → 2026-12-23)
+
+**Fait :**
+- Projet **Next.js 16.5** (App Router, TypeScript strict, Turbopack, ESLint), **Tailwind CSS 4.3**, **shadcn/ui** (style radix-nova), **next-intl 4.17**, Prettier (+ plugin Tailwind), **Vitest**.
+- Structure de dossiers de §4 (dossiers encore vides avec `.gitkeep`).
+- **Design system** :
+  - palette cuivre / bleu nuit sur fond crème, contrastes AA vérifiés (§5.7), plus un vert WhatsApp foncé `#0E7A4F` (5,4:1), car le vert officiel `#25D366` est illisible avec du blanc ;
+  - police Inter auto-hébergée ;
+  - boutons et champs de 44 px de haut, texte des champs en 16 px (pas de zoom automatique sur mobile) ;
+  - composants : Button (dont variante `whatsapp`), Card, Badge (variantes `domain-languages`, `domain-office`, `domain-data`, `level`, `format`), Input, Label, Textarea, Select, Checkbox, RadioGroup, Dialog, Sheet, toasts (sonner) ;
+  - logo texte provisoire : pastille « K » cuivre + « Knowledge Academy » ;
+  - page interne `/design-system` (non indexée, désactivable avec `DISABLE_DESIGN_SYSTEM=true`).
+- **Layout** :
+  - en-tête : menu complet à partir de 1024 px ; en dessous, appel direct et menu latéral ;
+  - sélecteur FR | EN et bouton « Réserver » ;
+  - pied de page : Lubumbashi, téléphone, WhatsApp, e-mail « [à compléter] », communes, réseaux masqués tant qu'ils sont vides ;
+  - boutons flottants WhatsApp (message prérempli avec le nom de la page) et appel (mobile uniquement) ;
+  - lien d'évitement « Aller au contenu ».
+- **Multilingue** :
+  - `/` en français, `/en` en anglais, URL traduites (`/formations` ↔ `/en/courses`, etc.), pas de détection de la langue du navigateur ;
+  - page 404 traduite aux couleurs du site, avec WhatsApp, pour toutes les rubriques pas encore créées.
+- **PWA** :
+  - manifeste, icônes 192 / 512 / maskable et icône Apple générées par `npm run icons` ;
+  - service worker écrit à la main (`public/sw.js`) et page hors ligne bilingue (`public/offline.html`).
+- **Accueil provisoire** : accroche, formats, 3 domaines, contacts. L'accueil complet arrive en Phase 2.
+- `.env.example`, `README.md` (lancement en local), 18 tests unitaires (téléphone RDC, liens WhatsApp).
+- Vérifications : `typecheck`, `lint`, `test` et `build` au vert ; pages testées en production locale (FR, EN, 404 traduites, manifeste, service worker).
+
+**Fichiers clés :**
+- Configuration : `next.config.ts`, `src/proxy.ts`
+- Multilingue : `src/i18n/` (`routing.ts`, `request.ts`, `navigation.ts`, `client-messages.ts`), `messages/fr.json`, `messages/en.json`
+- Pages : `src/app/[locale]/layout.tsx`, `page.tsx`, `not-found.tsx`, `[...rest]/page.tsx`, `design-system/`
+- Design system et layout : `src/app/globals.css`, `src/components/ui/`, `src/components/layout/`
+- Utilitaires : `src/lib/phone.ts`, `src/lib/whatsapp.ts`, `src/lib/site-config.ts`
+- PWA : `src/app/manifest.ts`, `public/sw.js`, `public/offline.html`, `scripts/generate-icons.mjs`
+- Tests : `tests/unit/`
+
+**Décisions prises :**
+- D1.1, D1.2 et D1.4 validées ; dépôt GitHub en place (D1.3).
+- **`cacheComponents` désactivé.** Next 16.5 l'active par défaut, mais next-intl ne le prend pas encore en charge. On utilise le rendu statique classique (`generateStaticParams` + `setRequestLocale`). À réévaluer quand next-intl le supportera.
+- Le nom npm du projet est `knowledge-academy` (npm refuse les majuscules du dossier `ACADEMY`).
+- `npm run typecheck` lance d'abord `next typegen`, qui génère les types `PageProps` / `LayoutProps` de Next 16.
+- **Traductions envoyées au navigateur limitées** aux textes des composants interactifs (`LAYOUT_CLIENT_NAMESPACES`). Le reste est rendu côté serveur, ce qui allège chaque page.
+- Le paquet `cn` (publié par l'équipe shadcn) remplace `clsx` + `tailwind-merge` ; `next-themes` a été retiré (pas de mode sombre).
+- Pour l'instant, les commits vont directement sur `main`, ce qui déclenche le déploiement Vercel.
+- **Menu mobile en `<dialog>` HTML natif** au lieu du Sheet Radix prévu : même accessibilité (focus, Échap) sans bibliothèque. Le composant Sheet reste disponible pour plus tard.
+- **Notifications (sonner) chargées seulement sur les pages qui en affichent**, et non plus sur tout le site.
+- **Poids mesuré** : JavaScript de l'accueil ≈ **183 Ko en Brotli** (212 Ko en gzip), sous le budget de 200 Ko ; HTML de l'accueil ≈ 10 Ko. L'essentiel est le socle React / Next.js.
+
+**Points en suspens :**
+- Les rubriques du menu (Formations, Entreprises…) et « Réserver » affichent la 404 jusqu'aux Phases 2 et 4 (prévu, D1.1).
+- **Compilation très lente sur le poste local** (environ 35 min la première fois) : prévoir du temps pour `npm run build` en local, ou s'appuyer sur Vercel.
+- Mesure Lighthouse sur un vrai Android : à faire une fois le site vitrine en ligne (Phase 2), puis en Phase 9.
+- E-mail public, réseaux sociaux, nom de domaine : à renseigner dans les variables d'environnement Vercel dès qu'ils existent.
+
 ---
 
 ## 10. Questions et décisions en attente
@@ -767,10 +822,10 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 
 | N° | Décision proposée |
 |---|---|
-| D1.1 | Liens du menu vers des pages pas encore créées : page 404 aux couleurs du site avec WhatsApp. |
-| D1.2 | Vitest minimal dès la Phase 1, Playwright en Phase 9. |
+| D1.1 | ✅ Validée (2026-12-21) : liens du menu vers des pages pas encore créées → page 404 aux couleurs du site avec WhatsApp. |
+| D1.2 | ✅ Validée : Vitest dès la Phase 1, Playwright en Phase 9. |
 | D1.3 | ✅ Dépôt créé et poussé sur `github.com/Jamesmvuye/KNOWLEDGE-ACADEMY` (2026-12-20). Reste à valider : une branche par phase, commit en fin de phase. |
-| D1.4 | Police Inter (environ 30 Ko). |
+| D1.4 | ✅ Validée : police Inter. |
 | D2.1 | Formulaires de la Phase 2 → WhatsApp prérempli (enregistrement en base en Phase 3). |
 | D2.2 | Tarifs « à confirmer » tant que la grille n'est pas fournie. |
 | D2.3 | Distinguer « Excel avancé » (bureautique) et « Excel pour l'analyse de données » (TCD, Power Query). |
@@ -825,7 +880,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 ### 11.1 Terminé
 
 - Cadrage complet des 9 phases : contexte, stack, architecture, conventions, schéma v2, pages par rôle, plans détaillés, risques et décisions à prendre.
-- **Aucun code n'est écrit.** Aucune fonctionnalité n'est disponible.
+- **Phase 1 (2026-12-23)** : projet initialisé, design system, en-tête, pied de page, boutons WhatsApp et appel, FR/EN, page 404, PWA de base. Voir le journal (§9).
 
 ### 11.2 Reste à faire
 
@@ -843,7 +898,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 - Google Search Console, Google Business Profile.
 
 **3. Côté développement**
-- Construire les Phases 1 à 9 dans l'ordre, chacune validée puis journalisée.
+- Construire les Phases 2 à 9 dans l'ordre, chacune validée puis journalisée.
 
 **4. Avant la mise en ligne**
 - Choix de l'hébergeur commercial (Q15).

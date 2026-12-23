@@ -1,0 +1,166 @@
+{
+  "Metadata": {
+    "title": "Knowledge Academy — Training in Lubumbashi",
+    "description": "Language, office software and data analysis courses at home, at your office or online, in Lubumbashi."
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "toBeCompleted": "[to be completed]"
+  },
+  "Contact": {
+    "whatsappDefault": "Hello Knowledge Academy, I would like information about your courses."
+  },
+  "Nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "companies": "Companies",
+    "students": "Students",
+    "placementTest": "Placement test",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "book": "Book",
+    "designSystem": "Design system"
+  },
+  "Header": {
+    "mainNav": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menuTitle": "Menu",
+    "call": "Call Knowledge Academy",
+    "homeLink": "Knowledge Academy, back to home page"
+  },
+  "LanguageSwitcher": {
+    "label": "Language",
+    "fr": "Français",
+    "en": "English"
+  },
+  "Footer": {
+    "tagline": "Training at home, at the office and online, one-to-one or in groups.",
+    "contactTitle": "Contact",
+    "location": "Lubumbashi, Haut-Katanga, DRC",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "zonesTitle": "Areas served",
+    "socialTitle": "Social media",
+    "socialSoon": "Coming soon",
+    "rights": "© {year} Knowledge Academy. All rights reserved."
+  },
+  "Floating": {
+    "whatsapp": "Message Knowledge Academy on WhatsApp",
+    "call": "Call Knowledge Academy",
+    "message": "Hello Knowledge Academy, I am contacting you from the \"{page}\" page of your website. "
+  },
+  "Home": {
+    "eyebrow": "Lubumbashi · Haut-Katanga",
+    "title": "Learn at home, at the office or online, in Lubumbashi",
+    "subtitle": "Languages, office software and data analysis tools, with trainers who come to your area.",
+    "ctaBook": "Book a course",
+    "ctaWhatsApp": "Chat on WhatsApp",
+    "domainsTitle": "What we teach",
+    "domains": {
+      "languages": "Languages",
+      "languagesText": "English, Spanish, German and Chinese, from beginner to advanced.",
+      "office": "Office software",
+      "officeText": "Computer basics, Word, Excel, PowerPoint, Outlook and Google Workspace.",
+      "data": "Data analysis",
+      "dataText": "Advanced Excel, Power BI, SPSS, Stata, R, Python, KoboToolbox, QGIS…"
+    },
+    "notice": "The full website is coming very soon. Meanwhile, call us on <phone>{number}</phone> or message us on WhatsApp."
+  },
+  "Badges": {
+    "domain": {
+      "languages": "Languages",
+      "office": "Office software",
+      "data": "Data analysis"
+    },
+    "mode": {
+      "home": "At home",
+      "office": "At the office",
+      "online": "Online"
+    },
+    "format": {
+      "individual": "One-to-one",
+      "group": "Group"
+    }
+  },
+  "NotFound": {
+    "metaTitle": "Page not found",
+    "title": "This page doesn't exist yet",
+    "text": "Several sections of the website are being prepared. Come back soon, or message us: we reply quickly on WhatsApp.",
+    "home": "Back to home page",
+    "whatsapp": "Message us on WhatsApp",
+    "whatsappMessage": "Hello Knowledge Academy, I was looking for a page on your website that is not available yet. "
+  },
+  "Pages": {
+    "home": "Home",
+    "courses": "Courses",
+    "companies": "Companies",
+    "students": "Students",
+    "placementTest": "Placement test",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "book": "Book",
+    "designSystem": "Design system",
+    "other": "Website"
+  },
+  "DesignSystem": {
+    "metaTitle": "Design system",
+    "title": "Design system",
+    "intro": "Knowledge Academy components and colours. Internal page, not indexed.",
+    "colors": "Colours",
+    "contrast": "Contrast {ratio}:1",
+    "typography": "Typography",
+    "sampleHeading1": "Page title (H1)",
+    "sampleHeading2": "Section title (H2)",
+    "sampleHeading3": "Subtitle (H3)",
+    "sampleBody": "Body text at 16 px: readable on a small Android screen, even in bright sunlight.",
+    "sampleMuted": "Secondary text for additional information.",
+    "buttons": "Buttons",
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "outline": "Outline",
+    "ghost": "Ghost",
+    "link": "Link",
+    "destructive": "Danger",
+    "disabled": "Disabled",
+    "small": "Small",
+    "large": "Large",
+    "badges": "Badges",
+    "domainBadges": "Domains",
+    "levelBadges": "Levels",
+    "formatBadges": "Formats",
+    "cards": "Cards",
+    "cardTitle": "General English",
+    "cardDescription": "From A1 to C2, at home or online.",
+    "cardBody": "Sample course card. The real cards arrive in Phase 2.",
+    "cardAction": "View course",
+    "forms": "Form fields",
+    "nameLabel": "Full name",
+    "namePlaceholder": "e.g. Marie Kabila",
+    "phoneLabel": "Phone / WhatsApp",
+    "phonePlaceholder": "+243 9xx xxx xxx",
+    "phoneError": "Invalid number: please enter a DRC phone number.",
+    "communeLabel": "Area",
+    "communePlaceholder": "Choose an area",
+    "landmarkLabel": "Landmark",
+    "landmarkPlaceholder": "e.g. opposite the church, near the market…",
+    "modeLabel": "Preferred format",
+    "consentLabel": "I agree to be contacted by Knowledge Academy",
+    "dialogs": "Dialogs and notifications",
+    "openDialog": "Open a dialog",
+    "dialogTitle": "Confirm request",
+    "dialogDescription": "Sample dialog. The agency will contact you to confirm.",
+    "dialogConfirm": "Confirm",
+    "dialogCancel": "Cancel",
+    "showToast": "Show a notification",
+    "toastSuccess": "Request sent",
+    "toastSuccessText": "We will contact you shortly.",
+    "showErrorToast": "Error notification",
+    "toastError": "Something went wrong",
+    "toastErrorText": "Check your connection and try again.",
+    "logo": "Temporary logo"
+  }
+}
