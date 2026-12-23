@@ -557,27 +557,31 @@
     "metaDescription": "Free placement test in English, Spanish, German, Chinese, office software and data analysis in Lubumbashi. Find the course that matches your level.",
     "eyebrow": "Free, no commitment",
     "title": "Free placement test",
-    "intro": "Before you start, we assess your level to recommend the course and pace that suit you.",
+    "intro": "Answer a few questions online: your level is calculated automatically and we recommend the right course. Free, with no commitment.",
     "howTitle": "How does it work?",
     "steps": [
       {
-        "title": "Contact us",
-        "text": "Tell us on WhatsApp which language or software you are interested in."
+        "title": "Choose your test",
+        "text": "Language, office software or data analysis, depending on the course you are interested in."
       },
       {
-        "title": "Assessment",
-        "text": "A few questions and a short talk with a trainer, online or by phone."
+        "title": "Answer the questions",
+        "text": "One question at a time. The test stops as soon as the questions become too difficult."
       },
       {
-        "title": "Recommendation",
-        "text": "We tell you your level and the most suitable course."
+        "title": "Get your result",
+        "text": "Estimated level and recommended course, to send on WhatsApp or book straight away."
       }
     ],
-    "domainsTitle": "For which courses?",
-    "domainsText": "Languages (English, Spanish, German, Chinese — levels A1 to C2 or beginner to advanced), office software (Word, Excel…) and data analysis tools (Excel, Power BI, SPSS…).",
-    "soon": "Coming soon: the online placement test, right on this website.",
-    "cta": "Request my test on WhatsApp",
-    "whatsappMessage": "Hello Knowledge Academy, I would like to take the free placement test for: "
+    "cta": "A question? Message us on WhatsApp",
+    "whatsappMessage": "Hello Knowledge Academy, I would like to take the free placement test for: ",
+    "chooseTitle": "Choose your test",
+    "questions": "{count} questions maximum",
+    "minutes": "about {minutes} min",
+    "startTest": "Take this test",
+    "languageGroup": "Languages",
+    "skillsGroup": "Computing",
+    "testTitle": "Placement test: {name}"
   },
   "Book": {
     "metaTitle": "Book a course",
@@ -683,5 +687,68 @@
         "text": "You can ask to see, correct or delete your information by contacting us at +243 989 342 097 or teachingdep@gmail.com."
       }
     ]
+  },
+  "Quiz": {
+    "profileTitle": "You are:",
+    "profiles": {
+      "adult": "An adult, university student or professional",
+      "primary": "A primary school pupil",
+      "secondary": "A secondary school pupil"
+    },
+    "contactTitle": "Your details",
+    "contactIntro": "They are used to send your result on WhatsApp and to contact you again if you wish. Nothing is stored on this website.",
+    "consent": "I agree that Knowledge Academy may contact me about my result.",
+    "consentRequired": "Tick this box to start the test.",
+    "start": "Start the test",
+    "resumed": "We found your answers: you are picking up where you left off.",
+    "progress": "Question {current} of {total} maximum",
+    "progressSkills": "Question {current} of {total}",
+    "levelBlock": "Level {level}",
+    "instruction": "Choose the correct answer.",
+    "next": "Confirm and continue",
+    "chooseAnswer": "Choose an answer to continue.",
+    "skillsTitle": "Your experience",
+    "skillsCourse": "Which course are you interested in?",
+    "comfortQuestion": "How often do you use a computer?",
+    "comfort": ["Never or almost never", "Rarely", "Regularly", "Every day (work or studies)"],
+    "selfQuestion": "What is your current level in this course?",
+    "self": [
+      "I have never used this software",
+      "I know the basics",
+      "I am comfortable with it",
+      "I master the advanced features"
+    ],
+    "continue": "Continue",
+    "practicalTitle": "Practical questions",
+    "resultTitle": "Your result",
+    "resultFor": "Test: {test}",
+    "score": "{correct} correct answer(s) out of {total} questions asked",
+    "skillsScore": "{correct} correct answer(s) out of {total} practical questions",
+    "estimatedLevel": "Estimated level",
+    "belowFirst": "Complete beginner",
+    "recommended": "Recommended course",
+    "recommendedModule": "{course} — level {level}",
+    "capped": "You reached the highest level of this test: the trainer will fine-tune your learning path.",
+    "formula": "Recommended option",
+    "basicsFirst": "We recommend starting with “{course}” to get comfortable with the computer.",
+    "perLevelTitle": "Details by level",
+    "perLevel": "{correct} / {total}",
+    "validated": "passed",
+    "notValidated": "not passed",
+    "notReached": "not reached",
+    "resultNote": "This result is an automatically calculated estimate. The trainer confirms it during the first session.",
+    "sendResult": "Send my result on WhatsApp",
+    "book": "Book this course",
+    "call": "Call",
+    "viewCourse": "View the course",
+    "restart": "Take the test again",
+    "waIntro": "Hello Knowledge Academy, here is my placement test result.",
+    "waName": "Name",
+    "waPhone": "Phone",
+    "waTest": "Test",
+    "waProfile": "Profile",
+    "waScore": "Score",
+    "waLevel": "Estimated level",
+    "waCourse": "Recommended course"
   }
 }

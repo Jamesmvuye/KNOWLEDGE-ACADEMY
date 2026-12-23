@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { COURSES, DOMAINS } from "@/data/formations";
+import { PLACEMENT_TESTS } from "@/data/placement";
 import { DOMAIN_SLUGS } from "@/data/slugs";
 import { routing } from "@/i18n/routing";
 import {
@@ -48,6 +49,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
       } as HrefByLocale,
       priority: 0.7,
+    })),
+    ...PLACEMENT_TESTS.map((t) => ({
+      hrefs: {
+        fr: { pathname: "/placement-test/[test]", params: { test: t.slug.fr } },
+        en: { pathname: "/placement-test/[test]", params: { test: t.slug.en } },
+      } as HrefByLocale,
+      priority: 0.6,
     })),
   ];
 

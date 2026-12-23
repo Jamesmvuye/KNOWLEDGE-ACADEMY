@@ -42,14 +42,24 @@ export const COURSE_SLUGS = {
 
 export type CourseId = keyof typeof COURSE_SLUGS;
 
+/** Adresses des tests de niveau (src/data/placement). */
+export const TEST_SLUGS = {
+  english: { fr: "anglais", en: "english" },
+  spanish: { fr: "espagnol", en: "spanish" },
+  german: { fr: "allemand", en: "german" },
+  chinese: { fr: "chinois", en: "chinese" },
+  office: { fr: "bureautique", en: "office-software" },
+  data: { fr: "analyse-de-donnees", en: "data-analysis" },
+} as const;
+
 /** Traduit un slug d'une langue vers l'autre (domaine ou formation). */
 export function translateSlug(
-  kind: "domain" | "course",
+  kind: "domain" | "course" | "test",
   slug: string,
   from: "fr" | "en",
   to: "fr" | "en",
 ): string | undefined {
   const table: Record<string, { fr: string; en: string }> =
-    kind === "domain" ? DOMAIN_SLUGS : COURSE_SLUGS;
+    kind === "domain" ? DOMAIN_SLUGS : kind === "test" ? TEST_SLUGS : COURSE_SLUGS;
   return Object.values(table).find((s) => s[from] === slug)?.[to];
 }

@@ -17,9 +17,15 @@ import { WhatsAppIcon } from "./whatsapp-icon";
 export function FloatingActions() {
   const t = useTranslations();
   const pathname = usePathname();
-  const params = useParams<{ domain?: string; course?: string }>();
+  const params = useParams<{ domain?: string; course?: string; test?: string }>();
   // Pages de domaine et de formation : le chemin est rempli (ex. /courses/langues).
-  const key = params.course ? "course" : params.domain ? "courses" : PAGE_KEYS[pathname];
+  const key = params.test
+    ? "placementTest"
+    : params.course
+      ? "course"
+      : params.domain
+        ? "courses"
+        : PAGE_KEYS[pathname];
   const page = t(`Pages.${key ?? "other"}`);
   const whatsappUrl = buildWhatsAppUrl(siteConfig.whatsapp, t("Floating.message", { page }));
 

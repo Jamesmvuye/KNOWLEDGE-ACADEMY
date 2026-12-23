@@ -17,9 +17,15 @@ export function LanguageSwitcher({ className }: { className?: string }) {
   const t = useTranslations("LanguageSwitcher");
   const locale = useLocale() as Locale;
   const pathname = usePathname();
-  const params = useParams<{ domain?: string; course?: string }>();
+  const params = useParams<{ domain?: string; course?: string; test?: string }>();
 
   function hrefFor(target: Locale) {
+    if (params.test) {
+      const test = translateSlug("test", params.test, locale, target);
+      return test
+        ? ({ pathname: "/placement-test/[test]", params: { test } } as const)
+        : ("/placement-test" as const);
+    }
     if (params.domain && params.course) {
       const domain = translateSlug("domain", params.domain, locale, target);
       const course = translateSlug("course", params.course, locale, target);

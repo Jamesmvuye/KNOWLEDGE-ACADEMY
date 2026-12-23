@@ -19,6 +19,7 @@ export const routing = defineRouting({
     "/companies": { fr: "/entreprises", en: "/companies" },
     "/students": { fr: "/eleves", en: "/students" },
     "/placement-test": { fr: "/test-de-niveau", en: "/placement-test" },
+    "/placement-test/[test]": { fr: "/test-de-niveau/[test]", en: "/placement-test/[test]" },
     "/about": { fr: "/a-propos", en: "/about" },
     "/contact": "/contact",
     "/faq": "/faq",

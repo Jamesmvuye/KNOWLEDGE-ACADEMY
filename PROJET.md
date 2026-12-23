@@ -3,7 +3,7 @@
 > Document de référence du projet. **À relire au début de chaque phase** et **à mettre à jour à la fin de chaque phase** (section « Journal des phases »).
 > Dernière mise à jour : 2026-12-23 (fin de la Phase 1).
 
-> **État actuel : Phase 2 terminée** (site vitrine public FR/EN : 25 formations, catalogue filtrable, pages Entreprises, Élèves, Contact, FAQ, SEO local).
+> **État actuel : Phase 2 terminée, test de niveau en ligne livré en avance** (site vitrine public FR/EN : 25 formations, catalogue filtrable, pages Entreprises, Élèves, Contact, FAQ, SEO local).
 > Phases 3 à 9 : cadrées, en attente de validation. Prochaine étape : valider le schéma de la Phase 3 (décisions D3.x de la [section 10](#10-questions-et-décisions-en-attente)).
 
 ---
@@ -518,7 +518,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 | 1 | Initialisation et design system | ✅ **Terminée** (2026-12-23) |
 | 2 | Site vitrine public | ✅ **Terminée** (2026-12-23) |
 | 3 | Base de données et authentification | Schéma présenté, **en attente de validation** |
-| 4 | Test de niveau et réservation | Parcours présenté, **en attente de validation** |
+| 4 | Test de niveau et réservation | Test de niveau **autonome en ligne** livré en avance (2026-12-23, DT.1) ; enregistrement en base et réservation complète **en attente de validation** |
 | 5 | Devis, suivi des paiements hors ligne et factures | Plan présenté, **en attente de validation** |
 | 6 | Espaces apprenant, parent, formateur et entreprise | Arborescence présentée, **en attente de validation** |
 | 7 | Back-office administrateur | Plan présenté, **en attente de validation** |
@@ -847,6 +847,32 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 - Page « À propos » réécrite : présentation, mission, ce que nous faisons, comment nous travaillons, publics, valeurs, approche. Mention « provisoire » retirée.
 - Mentions légales et confidentialité : bandeau « provisoire » et ligne « RCCM, identification nationale et numéro d'impôt : [à compléter] » retirés.
 
+### Test de niveau en ligne, version autonome (2026-12-23)
+
+Construit en avance sur la Phase 4, à la demande de l'agence (décisions DT.1 à DT.4).
+
+**Fait :**
+- **6 tests** : anglais, espagnol, allemand, chinois mandarin, bureautique, analyse de données.
+  - Adresses : `/test-de-niveau` (choix du test), puis `/test-de-niveau/anglais`, `/test-de-niveau/chinois`, `/test-de-niveau/bureautique`… et `/en/placement-test/english`, etc.
+- **Langues** : profil (adulte, élève du primaire, élève du secondaire), questions groupées par niveau.
+  - Banques : 40 questions par langue européenne (10 en A1 et A2, 5 de B1 à C2), 24 en chinois.
+  - **Correction automatique** : un niveau est validé avec 60 % de bonnes réponses ; le test s'arrête au premier niveau non validé.
+  - Résultat : niveau estimé (dernier niveau validé, ou « Grand débutant »), formation conseillée (niveau suivant, ou plafond atteint), détail par niveau, formule « Soutien pour élèves » pour les élèves.
+- **Bureautique / analyse** : choix de la formation, fréquence d'utilisation de l'ordinateur, niveau ressenti, 5 questions pratiques.
+  - Score sur 8 → débutant, intermédiaire ou avancé ; pour Excel, le test oriente vers Excel base, intermédiaire ou avancé ; « Initiation à l'ordinateur » conseillée si l'ordinateur est nouveau.
+- Coordonnées demandées avant le test (nom et téléphone obligatoires, e-mail facultatif, consentement).
+- Réponses gardées sur l'appareil en cas de coupure (reprise automatique), effacées à la fin du test.
+- Fin du test : boutons « Envoyer mon résultat sur WhatsApp » (message complet prérempli), « Réserver cette formation » (formation présélectionnée), « Appeler ».
+- SEO : métadonnées par test, fil d'Ariane, sitemap (90 adresses).
+- **Tests** : 49 au vert, dont 17 sur les banques de questions et la correction. Parcours vérifié dans Chrome (validation, reprise, arrêt anticipé, résultat, message WhatsApp, Excel, chinois en anglais).
+
+**Fichiers clés :** `src/data/placement/` (questions), `src/features/placement-test/` (`scoring.ts`, `placement-quiz.tsx`), `src/app/[locale]/placement-test/`, `tests/unit/placement.test.ts`.
+
+**Points en suspens :**
+- **Relecture des questions par un formateur** (surtout l'allemand, l'espagnol et le chinois) avant d'en faire la promotion.
+- Les bonnes réponses sont dans le code de la page : acceptable pour un test d'orientation gratuit. En Phase 4, la correction passera sur le serveur et les résultats seront enregistrés (`placement_results`).
+- Poids : JavaScript des pages de test ≈ 218 Ko en gzip (+7 Ko).
+
 ---
 
 ## 10. Questions et décisions en attente
@@ -901,6 +927,10 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 | D2.5 | ✅ Validée : carte OpenStreetMap chargée au clic. |
 | D2.6 | ✅ Validée : horaires « Lundi–samedi, 8 h–18 h (à confirmer) ». |
 | D2.7 | ✅ Validée : pages légales provisoires (`/mentions-legales`, `/confidentialite`). |
+| DT.1 | ✅ Validée (2026-12-23) : test de niveau autonome construit avant les Phases 3 et 4, corrigé automatiquement dans le navigateur ; résultat envoyé par le visiteur sur WhatsApp, rien n'est enregistré. |
+| DT.2 | ✅ Validée : 30 questions pour les adultes (A1 → C2), 20 pour les élèves (primaire A1-A2, secondaire A1-B2), 24 pour le chinois. |
+| DT.3 | ✅ Validée : bureautique et analyse de données = auto-évaluation + 5 questions pratiques. |
+| DT.4 | ✅ Validée : questions rédigées par le développeur, **à relire par un formateur** avant d'en faire la promotion. |
 | D3.1 | Tables ajoutées : `learners`, `levels`, `formulas`, `course_prices`, `class_groups`, etc. Rôle `company` au lieu de « entreprise ». |
 | D3.3 | Service d'e-mail Resend (ou Brevo) : compte à créer. |
 | D3.4 | Deux projets Supabase (dev, prod), sans Docker. |

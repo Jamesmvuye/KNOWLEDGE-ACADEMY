@@ -557,27 +557,31 @@
     "metaDescription": "Test de niveau gratuit en anglais, espagnol, allemand, chinois, bureautique et analyse de données à Lubumbashi. Trouvez la formation adaptée à votre niveau.",
     "eyebrow": "Gratuit et sans engagement",
     "title": "Test de niveau gratuit",
-    "intro": "Avant de commencer, nous évaluons votre niveau pour vous proposer la formation et le rythme qui vous conviennent.",
+    "intro": "Répondez à quelques questions en ligne : votre niveau est calculé automatiquement et nous vous conseillons la formation adaptée. Gratuit et sans engagement.",
     "howTitle": "Comment ça se passe ?",
     "steps": [
       {
-        "title": "Contactez-nous",
-        "text": "Indiquez-nous sur WhatsApp la langue ou le logiciel qui vous intéresse."
+        "title": "Choisissez votre test",
+        "text": "Langue, bureautique ou analyse de données, selon la formation qui vous intéresse."
       },
       {
-        "title": "Évaluation",
-        "text": "Quelques questions et un court échange avec un formateur, en ligne ou par téléphone."
+        "title": "Répondez aux questions",
+        "text": "Une question à la fois. Le test s'arrête dès que les questions deviennent trop difficiles."
       },
       {
-        "title": "Recommandation",
-        "text": "Nous vous indiquons votre niveau et la formation la plus adaptée."
+        "title": "Recevez votre résultat",
+        "text": "Niveau estimé et formation conseillée, à envoyer sur WhatsApp ou à réserver directement."
       }
     ],
-    "domainsTitle": "Pour quelles formations ?",
-    "domainsText": "Langues (anglais, espagnol, allemand, chinois — niveaux A1 à C2 ou débutant à avancé), bureautique (Word, Excel…) et logiciels d'analyse de données (Excel, Power BI, SPSS…).",
-    "soon": "Bientôt : le test de niveau en ligne, directement sur ce site.",
-    "cta": "Demander mon test sur WhatsApp",
-    "whatsappMessage": "Bonjour Knowledge Academy, je souhaite passer le test de niveau gratuit pour : "
+    "cta": "Une question ? Écrivez-nous sur WhatsApp",
+    "whatsappMessage": "Bonjour Knowledge Academy, je souhaite passer le test de niveau gratuit pour : ",
+    "chooseTitle": "Choisissez votre test",
+    "questions": "{count} questions au maximum",
+    "minutes": "environ {minutes} min",
+    "startTest": "Passer ce test",
+    "languageGroup": "Langues",
+    "skillsGroup": "Informatique",
+    "testTitle": "Test de niveau : {name}"
   },
   "Book": {
     "metaTitle": "Réserver une formation",
@@ -683,5 +687,73 @@
         "text": "Vous pouvez demander à consulter, corriger ou supprimer vos informations en nous contactant au +243 989 342 097 ou à teachingdep@gmail.com."
       }
     ]
+  },
+  "Quiz": {
+    "profileTitle": "Vous êtes :",
+    "profiles": {
+      "adult": "Adulte, étudiant ou professionnel",
+      "primary": "Élève du primaire",
+      "secondary": "Élève du secondaire"
+    },
+    "contactTitle": "Vos coordonnées",
+    "contactIntro": "Elles servent à vous envoyer votre résultat sur WhatsApp et à vous recontacter si vous le souhaitez. Rien n'est enregistré sur ce site.",
+    "consent": "J'accepte que Knowledge Academy me recontacte au sujet de mon résultat.",
+    "consentRequired": "Cochez cette case pour commencer le test.",
+    "start": "Commencer le test",
+    "resumed": "Nous avons retrouvé vos réponses : vous reprenez là où vous vous étiez arrêté(e).",
+    "progress": "Question {current} sur {total} au maximum",
+    "progressSkills": "Question {current} sur {total}",
+    "levelBlock": "Niveau {level}",
+    "instruction": "Choisissez la bonne réponse.",
+    "next": "Valider et continuer",
+    "chooseAnswer": "Choisissez une réponse pour continuer.",
+    "skillsTitle": "Votre pratique",
+    "skillsCourse": "Quelle formation vous intéresse ?",
+    "comfortQuestion": "À quelle fréquence utilisez-vous un ordinateur ?",
+    "comfort": [
+      "Jamais ou presque",
+      "Rarement",
+      "Régulièrement",
+      "Tous les jours (travail ou études)"
+    ],
+    "selfQuestion": "Quel est votre niveau actuel dans cette formation ?",
+    "self": [
+      "Je n'ai jamais utilisé ce logiciel",
+      "Je connais les bases",
+      "Je suis à l'aise",
+      "Je maîtrise les fonctions avancées"
+    ],
+    "continue": "Continuer",
+    "practicalTitle": "Questions pratiques",
+    "resultTitle": "Votre résultat",
+    "resultFor": "Test : {test}",
+    "score": "{correct} bonne(s) réponse(s) sur {total} questions posées",
+    "skillsScore": "{correct} bonne(s) réponse(s) sur {total} questions pratiques",
+    "estimatedLevel": "Niveau estimé",
+    "belowFirst": "Grand débutant",
+    "recommended": "Formation conseillée",
+    "recommendedModule": "{course} — niveau {level}",
+    "capped": "Vous avez atteint le niveau le plus élevé de ce test : le formateur affinera votre parcours.",
+    "formula": "Formule conseillée",
+    "basicsFirst": "Nous vous conseillons de commencer par « {course} » pour être à l'aise avec l'ordinateur.",
+    "perLevelTitle": "Détail par niveau",
+    "perLevel": "{correct} / {total}",
+    "validated": "validé",
+    "notValidated": "non validé",
+    "notReached": "non atteint",
+    "resultNote": "Ce résultat est une estimation calculée automatiquement. Le formateur le confirme lors de la première séance.",
+    "sendResult": "Envoyer mon résultat sur WhatsApp",
+    "book": "Réserver cette formation",
+    "call": "Appeler",
+    "viewCourse": "Voir la formation",
+    "restart": "Refaire le test",
+    "waIntro": "Bonjour Knowledge Academy, voici mon résultat au test de niveau.",
+    "waName": "Nom",
+    "waPhone": "Téléphone",
+    "waTest": "Test",
+    "waProfile": "Profil",
+    "waScore": "Score",
+    "waLevel": "Niveau estimé",
+    "waCourse": "Formation conseillée"
   }
 }
