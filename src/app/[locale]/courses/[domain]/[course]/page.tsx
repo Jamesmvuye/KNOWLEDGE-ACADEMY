@@ -1,7 +1,6 @@
 import {
   CalendarDaysIcon,
   CheckCircle2Icon,
-  ClockIcon,
   MapPinIcon,
   PhoneIcon,
   TagIcon,
@@ -97,8 +96,6 @@ export default async function CoursePage({
     siteConfig.whatsapp,
     t("Course.whatsappMessage", { course: title }),
   );
-  const duration =
-    course.durationNote?.[locale] ?? t("Course.hoursTotal", { hours: course.durationHours });
   const price =
     course.priceFromUsd === null
       ? t("Course.priceOnQuote")
@@ -140,7 +137,6 @@ export default async function CoursePage({
               },
             },
           }),
-      courseWorkload: `PT${course.durationHours}H`,
     })),
     ...(course.priceFromUsd === null
       ? {}
@@ -231,15 +227,10 @@ export default async function CoursePage({
             <ol className="space-y-3">
               {course.modules.map((m, i) => (
                 <li key={m.title.fr} className="rounded-xl border bg-card p-5">
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h3 className="font-semibold">
-                      <span className="text-copper-700">{i + 1}. </span>
-                      {m.title[locale]}
-                    </h3>
-                    <span className="text-sm whitespace-nowrap text-muted-foreground">
-                      {t("Course.moduleHours", { hours: m.hours })}
-                    </span>
-                  </div>
+                  <h3 className="font-semibold">
+                    <span className="text-copper-700">{i + 1}. </span>
+                    {m.title[locale]}
+                  </h3>
                   <p className="mt-2 text-muted-foreground">{m.content[locale]}</p>
                 </li>
               ))}
@@ -287,9 +278,6 @@ export default async function CoursePage({
               {t("Course.keyFacts")}
             </h2>
             <dl className="space-y-4 text-sm">
-              <Fact icon={ClockIcon} term={t("Course.duration")}>
-                {duration}
-              </Fact>
               <Fact icon={TagIcon} term={t("Course.levels")}>
                 {course.levels.map((lv) => levelLabel(course, lv, t)).join(", ")}
               </Fact>
@@ -362,7 +350,7 @@ function Fact({
   term,
   children,
 }: {
-  icon: typeof ClockIcon;
+  icon: typeof TagIcon;
   term: string;
   children: React.ReactNode;
 }) {

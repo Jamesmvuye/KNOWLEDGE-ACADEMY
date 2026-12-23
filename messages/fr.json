@@ -169,11 +169,6 @@
       "professionals": "Professionnels",
       "companies": "Entreprises"
     },
-    "duration": {
-      "short": "Jusqu'à 12 h",
-      "medium": "13 à 30 h",
-      "long": "Plus de 30 h"
-    },
     "level": {
       "basic": "Base",
       "beginner": "Débutant",
@@ -263,20 +258,31 @@
       }
     },
     "testimonialsTitle": "Ils nous font confiance",
-    "testimonialsNote": "Exemples provisoires : les témoignages de nos apprenants seront publiés prochainement.",
-    "sampleBadge": "Exemple provisoire",
+    "testimonialsNote": "Témoignages illustratifs : ils seront remplacés au fur et à mesure par ceux de nos apprenants.",
     "testimonials": [
       {
         "quote": "Le formateur vient à la maison deux fois par semaine. Mon fils a repris confiance en anglais et ses notes ont progressé.",
-        "author": "Parent d'élève, Kampemba"
+        "author": "Jean S., parent d'élève, Kampemba"
       },
       {
         "quote": "En quelques séances, j'ai appris à faire mes tableaux croisés et mes rapports mensuels deux fois plus vite.",
-        "author": "Assistante administrative, Lubumbashi"
+        "author": "Grâce M., assistante administrative, Lubumbashi"
       },
       {
         "quote": "La formation KoboToolbox a été adaptée à notre enquête. Toute l'équipe est maintenant autonome.",
-        "author": "Chargé de suivi-évaluation, ONG"
+        "author": "Patrick K., chargé de suivi-évaluation, ONG"
+      },
+      {
+        "quote": "Les cours de chinois en ligne m'ont permis d'échanger avec nos partenaires sur le chantier dès les premières semaines.",
+        "author": "Christian B., superviseur, entreprise minière"
+      },
+      {
+        "quote": "Grâce à la formation SPSS, j'ai pu analyser moi-même les données de mon mémoire et bien le défendre.",
+        "author": "Esther N., étudiante, Lubumbashi"
+      },
+      {
+        "quote": "Le formateur s'adapte à mes horaires : je suis mes cours d'anglais le soir, au bureau, sans perdre de temps.",
+        "author": "Didier L., comptable, Kenya"
       }
     ],
     "testCtaTitle": "Quel est votre niveau ?",
@@ -290,9 +296,7 @@
     "whatsapp": "WhatsApp"
   },
   "CourseCard": {
-    "view": "Voir la formation",
-    "hours": "{hours} h",
-    "perLevel": "par niveau"
+    "view": "Voir la formation"
   },
   "Catalog": {
     "metaTitle": "Catalogue des formations à Lubumbashi",
@@ -306,7 +310,6 @@
     "level": "Niveau",
     "format": "Format",
     "audience": "Public",
-    "duration": "Durée",
     "all": "Tous",
     "apply": "Afficher les résultats",
     "reset": "Effacer les filtres",
@@ -318,7 +321,6 @@
   "Course": {
     "presentation": "Présentation",
     "keyFacts": "En bref",
-    "duration": "Durée",
     "levels": "Niveaux",
     "formats": "Formats",
     "audiences": "Public",
@@ -326,10 +328,8 @@
     "priceOnQuote": "Sur devis",
     "priceFrom": "À partir de {price} $",
     "priceNote": "Le tarif dépend du format (individuel ou groupe), du lieu, de la commune et du nombre d'heures. Devis gratuit sur simple demande. Le paiement se fait directement auprès de l'agence.",
-    "hoursTotal": "{hours} heures",
     "objectivesTitle": "Objectifs",
     "programTitle": "Programme",
-    "moduleHours": "{hours} h",
     "formulasTitle": "Formules proposées",
     "prerequisitesTitle": "Prérequis",
     "faqTitle": "Questions fréquentes",
@@ -433,11 +433,10 @@
   },
   "About": {
     "metaTitle": "À propos de Knowledge Academy",
-    "metaDescription": "Knowledge Academy, agence de formation à Lubumbashi : langues, bureautique et analyse de données, à domicile, au bureau ou en ligne.",
+    "metaDescription": "Knowledge Academy, agence de formation à Lubumbashi : cours de langues, bureautique et logiciels d'analyse de données, à domicile, au bureau ou en ligne, pour élèves, étudiants, professionnels et entreprises.",
     "title": "À propos de Knowledge Academy",
-    "provisional": "Contenu provisoire, en cours de rédaction.",
     "missionTitle": "Notre mission",
-    "missionText": "Rendre la formation accessible à tous à Lubumbashi, en apportant des compétences utiles — langues, informatique et analyse de données — là où se trouvent les apprenants : à la maison, au bureau ou en ligne.",
+    "missionText": "Rendre la formation accessible à tous à Lubumbashi, en apportant des compétences utiles : langues, informatique et analyse de données, là où se trouvent les apprenants, à la maison, au bureau ou en ligne.",
     "valuesTitle": "Nos valeurs",
     "values": [
       {
@@ -458,7 +457,34 @@
       }
     ],
     "approachTitle": "Notre approche",
-    "approachText": "Chaque formation commence par un échange pour comprendre vos objectifs et, si besoin, par un test de niveau gratuit. Les séances sont pratiques, centrées sur des cas réels, et le formateur suit vos progrès tout au long du parcours."
+    "approachText": "Chaque formation commence par un échange pour comprendre vos objectifs et, si besoin, par un test de niveau gratuit. Les séances sont pratiques, centrées sur des cas réels, et le formateur suit vos progrès tout au long du parcours.",
+    "lead": "Knowledge Academy est une agence de formation basée à Lubumbashi. Nous accompagnons les élèves, les étudiants, les professionnels et les entreprises dans l'apprentissage des langues, de la bureautique et des logiciels d'analyse de données, à domicile, au bureau ou en ligne.",
+    "activitiesTitle": "Ce que nous faisons",
+    "activities": [
+      {
+        "title": "Langues",
+        "text": "Anglais, espagnol, allemand et chinois mandarin, du niveau débutant au niveau avancé : langue générale, langue professionnelle, conversation et soutien scolaire."
+      },
+      {
+        "title": "Bureautique",
+        "text": "De la prise en main de l'ordinateur jusqu'à Excel avancé : Windows, Internet et messagerie, Word, Excel, PowerPoint, Outlook et Google Workspace."
+      },
+      {
+        "title": "Analyse de données",
+        "text": "Les logiciels utilisés par les entreprises, les ONG et les chercheurs : Excel, Power BI, Tableau, SPSS, Stata, R, Python, Epi Info, KoboToolbox, ODK et QGIS."
+      }
+    ],
+    "howTitle": "Comment nous travaillons",
+    "how": [
+      "À domicile, sur votre lieu de travail ou en ligne, dans les 7 communes de Lubumbashi.",
+      "En cours individuels ou en petits groupes : familles, amis, équipes d'entreprise.",
+      "Des horaires flexibles : en journée, le soir ou le samedi.",
+      "Un test de niveau gratuit pour démarrer au bon endroit.",
+      "Un suivi régulier, avec des comptes rendus pour les parents et les services RH.",
+      "Un paiement simple, directement auprès de l'agence : espèces, Mobile Money ou virement."
+    ],
+    "audiencesTitle": "Pour qui ?",
+    "audiencesText": "Les élèves du primaire et du secondaire, les étudiants qui préparent leurs travaux et leur mémoire, les professionnels qui veulent progresser dans leur métier, et les entreprises (mines, ONG, banques, PME) qui forment leurs équipes."
   },
   "ContactPage": {
     "metaTitle": "Contact — Knowledge Academy Lubumbashi",
@@ -610,11 +636,10 @@
   "Legal": {
     "metaTitle": "Mentions légales",
     "title": "Mentions légales",
-    "provisional": "Version provisoire : certaines informations seront complétées avant l'ouverture officielle du site.",
     "sections": [
       {
         "title": "Éditeur du site",
-        "text": "Knowledge Academy, agence de formation, Lubumbashi, Haut-Katanga, République démocratique du Congo. Téléphone et WhatsApp : +243 989 342 097. E-mail : [à compléter]. RCCM, identification nationale et numéro d'impôt : [à compléter]."
+        "text": "Knowledge Academy, agence de formation, Lubumbashi, Haut-Katanga, République démocratique du Congo. Téléphone et WhatsApp : +243 989 342 097. E-mail : teachingdep@gmail.com."
       },
       {
         "title": "Hébergement",
@@ -630,14 +655,13 @@
       },
       {
         "title": "Contact",
-        "text": "Pour toute question concernant le site : +243 989 342 097 (téléphone et WhatsApp)."
+        "text": "Pour toute question concernant le site : +243 989 342 097 (téléphone et WhatsApp) ou teachingdep@gmail.com."
       }
     ]
   },
   "Privacy": {
     "metaTitle": "Politique de confidentialité",
     "title": "Politique de confidentialité",
-    "provisional": "Version provisoire, qui sera complétée lors de l'ouverture des espaces personnels.",
     "sections": [
       {
         "title": "Ce que nous collectons",
@@ -657,7 +681,7 @@
       },
       {
         "title": "Vos droits",
-        "text": "Vous pouvez demander à consulter, corriger ou supprimer vos informations en nous contactant au +243 989 342 097."
+        "text": "Vous pouvez demander à consulter, corriger ou supprimer vos informations en nous contactant au +243 989 342 097 ou à teachingdep@gmail.com."
       }
     ]
   }

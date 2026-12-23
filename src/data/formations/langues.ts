@@ -63,16 +63,6 @@ const LANGUAGE_FAQ: CourseFaq[] = [
       "We offer a free placement test. Contact us on WhatsApp: the trainer will guide you to the right level and option.",
     ),
   },
-  {
-    question: l(
-      "Combien d'heures faut-il pour passer un niveau ?",
-      "How many hours does it take to move up a level?",
-    ),
-    answer: l(
-      "Comptez 40 à 60 heures par niveau selon votre rythme et votre pratique entre les séances. Le formateur adapte le programme à vos objectifs.",
-      "Allow 40 to 60 hours per level depending on your pace and practice between sessions. The trainer adapts the programme to your goals.",
-    ),
-  },
 ];
 
 const LANGUAGE_BASE = {
@@ -344,7 +334,7 @@ export const LANGUAGE_COURSES: Course[] = [
           "Yes, on your premises or online, in groups or one-to-one, with a programme focused on your work: site operations, logistics, purchasing, administration.",
         ),
       },
-      LANGUAGE_FAQ[1],
+      LANGUAGE_FAQ[0],
     ],
     keywords: {
       fr: ["cours de chinois Lubumbashi", "chinois mandarin", "apprendre le chinois RDC"],

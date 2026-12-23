@@ -1,4 +1,4 @@
-import { ArrowRightIcon, ClockIcon } from "lucide-react";
+import { ArrowRightIcon } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import type { Course } from "@/data/types";
 import { DOMAIN_SLUGS } from "@/data/slugs";
@@ -37,12 +37,7 @@ export function CourseCard({
         </Link>
       </Heading>
       <p className="mt-2 flex-1 text-sm text-muted-foreground">{course.summary[locale]}</p>
-      <div className="mt-4 flex items-center justify-between gap-2 text-sm">
-        <span className="inline-flex items-center gap-1.5 text-navy-900">
-          <ClockIcon className="size-4" aria-hidden="true" />
-          {t("CourseCard.hours", { hours: course.durationHours })}
-          {course.domain === "languages" ? ` ${t("CourseCard.perLevel")}` : null}
-        </span>
+      <div className="mt-4 flex items-center justify-end gap-2 text-sm">
         <span
           className="inline-flex items-center gap-1 font-semibold text-copper-700"
           aria-hidden="true"

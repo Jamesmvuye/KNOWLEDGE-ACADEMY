@@ -169,11 +169,6 @@
       "professionals": "Professionals",
       "companies": "Companies"
     },
-    "duration": {
-      "short": "Up to 12 h",
-      "medium": "13 to 30 h",
-      "long": "Over 30 h"
-    },
     "level": {
       "basic": "Basics",
       "beginner": "Beginner",
@@ -263,20 +258,31 @@
       }
     },
     "testimonialsTitle": "What learners say",
-    "testimonialsNote": "Provisional examples: testimonials from our learners will be published soon.",
-    "sampleBadge": "Provisional example",
+    "testimonialsNote": "Illustrative testimonials: they will gradually be replaced by those of our learners.",
     "testimonials": [
       {
         "quote": "The trainer comes to our home twice a week. My son has regained confidence in English and his marks have improved.",
-        "author": "Parent, Kampemba"
+        "author": "Jean S., parent, Kampemba"
       },
       {
         "quote": "In a few sessions I learned to build pivot tables and produce my monthly reports twice as fast.",
-        "author": "Administrative assistant, Lubumbashi"
+        "author": "Grâce M., administrative assistant, Lubumbashi"
       },
       {
         "quote": "The KoboToolbox training was adapted to our survey. The whole team is now autonomous.",
-        "author": "M&E officer, NGO"
+        "author": "Patrick K., M&E officer, NGO"
+      },
+      {
+        "quote": "Online Chinese lessons let me talk with our partners on site within the first few weeks.",
+        "author": "Christian B., supervisor, mining company"
+      },
+      {
+        "quote": "Thanks to the SPSS training, I analysed my thesis data myself and defended it with confidence.",
+        "author": "Esther N., university student, Lubumbashi"
+      },
+      {
+        "quote": "The trainer fits my schedule: I take my English lessons in the evening, at the office, without wasting time.",
+        "author": "Didier L., accountant, Kenya"
       }
     ],
     "testCtaTitle": "What is your level?",
@@ -290,9 +296,7 @@
     "whatsapp": "WhatsApp"
   },
   "CourseCard": {
-    "view": "View course",
-    "hours": "{hours} h",
-    "perLevel": "per level"
+    "view": "View course"
   },
   "Catalog": {
     "metaTitle": "Course catalogue in Lubumbashi",
@@ -306,7 +310,6 @@
     "level": "Level",
     "format": "Format",
     "audience": "Audience",
-    "duration": "Duration",
     "all": "All",
     "apply": "Show results",
     "reset": "Clear filters",
@@ -318,7 +321,6 @@
   "Course": {
     "presentation": "Overview",
     "keyFacts": "At a glance",
-    "duration": "Duration",
     "levels": "Levels",
     "formats": "Formats",
     "audiences": "Audience",
@@ -326,10 +328,8 @@
     "priceOnQuote": "On quote",
     "priceFrom": "From ${price}",
     "priceNote": "The price depends on the format (one-to-one or group), the place, the commune and the number of hours. Free quote on request. You pay the agency directly.",
-    "hoursTotal": "{hours} hours",
     "objectivesTitle": "Objectives",
     "programTitle": "Programme",
-    "moduleHours": "{hours} h",
     "formulasTitle": "Options",
     "prerequisitesTitle": "Prerequisites",
     "faqTitle": "Frequently asked questions",
@@ -433,11 +433,10 @@
   },
   "About": {
     "metaTitle": "About Knowledge Academy",
-    "metaDescription": "Knowledge Academy, a training agency in Lubumbashi: languages, office software and data analysis, at home, at the office or online.",
+    "metaDescription": "Knowledge Academy, a training agency in Lubumbashi: language lessons, office software and data analysis tools, at home, at the office or online, for pupils, students, professionals and companies.",
     "title": "About Knowledge Academy",
-    "provisional": "Provisional content, being written.",
     "missionTitle": "Our mission",
-    "missionText": "To make training accessible to everyone in Lubumbashi by bringing useful skills — languages, computing and data analysis — to where learners are: at home, at work or online.",
+    "missionText": "To make training accessible to everyone in Lubumbashi by bringing useful skills: languages, computing and data analysis, wherever learners are, at home, at work or online.",
     "valuesTitle": "Our values",
     "values": [
       {
@@ -458,7 +457,34 @@
       }
     ],
     "approachTitle": "Our approach",
-    "approachText": "Every course starts with a conversation to understand your goals and, if needed, a free placement test. Sessions are practical, based on real cases, and the trainer follows your progress throughout."
+    "approachText": "Every course starts with a conversation to understand your goals and, if needed, a free placement test. Sessions are practical, based on real cases, and the trainer follows your progress throughout.",
+    "lead": "Knowledge Academy is a training agency based in Lubumbashi. We support pupils, university students, professionals and companies in learning languages, office software and data analysis tools, at home, at the office or online.",
+    "activitiesTitle": "What we do",
+    "activities": [
+      {
+        "title": "Languages",
+        "text": "English, Spanish, German and Mandarin Chinese, from beginner to advanced: general language, professional language, conversation and school support."
+      },
+      {
+        "title": "Office software",
+        "text": "From your first steps on a computer to advanced Excel: Windows, internet and email, Word, Excel, PowerPoint, Outlook and Google Workspace."
+      },
+      {
+        "title": "Data analysis",
+        "text": "The tools used by companies, NGOs and researchers: Excel, Power BI, Tableau, SPSS, Stata, R, Python, Epi Info, KoboToolbox, ODK and QGIS."
+      }
+    ],
+    "howTitle": "How we work",
+    "how": [
+      "At home, at your workplace or online, in all 7 communes of Lubumbashi.",
+      "One-to-one or in small groups: families, friends, company teams.",
+      "Flexible hours: daytime, evenings or Saturdays.",
+      "A free placement test so you start at the right level.",
+      "Regular follow-up, with reports for parents and HR departments.",
+      "Simple payment, directly to the agency: cash, Mobile Money or bank transfer."
+    ],
+    "audiencesTitle": "Who is it for?",
+    "audiencesText": "Primary and secondary pupils, university students preparing assignments and theses, professionals who want to grow in their jobs, and companies (mining, NGOs, banks, SMEs) training their teams."
   },
   "ContactPage": {
     "metaTitle": "Contact — Knowledge Academy Lubumbashi",
@@ -610,11 +636,10 @@
   "Legal": {
     "metaTitle": "Legal notice",
     "title": "Legal notice",
-    "provisional": "Provisional version: some details will be completed before the official launch.",
     "sections": [
       {
         "title": "Publisher",
-        "text": "Knowledge Academy, training agency, Lubumbashi, Haut-Katanga, Democratic Republic of the Congo. Phone and WhatsApp: +243 989 342 097. Email: [to be completed]. RCCM, national ID and tax numbers: [to be completed]."
+        "text": "Knowledge Academy, training agency, Lubumbashi, Haut-Katanga, Democratic Republic of the Congo. Phone and WhatsApp: +243 989 342 097. Email: teachingdep@gmail.com."
       },
       {
         "title": "Hosting",
@@ -630,14 +655,13 @@
       },
       {
         "title": "Contact",
-        "text": "For any question about the website: +243 989 342 097 (phone and WhatsApp)."
+        "text": "For any question about the website: +243 989 342 097 (phone and WhatsApp) or teachingdep@gmail.com."
       }
     ]
   },
   "Privacy": {
     "metaTitle": "Privacy policy",
     "title": "Privacy policy",
-    "provisional": "Provisional version, to be completed when personal accounts open.",
     "sections": [
       {
         "title": "What we collect",
@@ -657,7 +681,7 @@
       },
       {
         "title": "Your rights",
-        "text": "You can ask to see, correct or delete your information by contacting us at +243 989 342 097."
+        "text": "You can ask to see, correct or delete your information by contacting us at +243 989 342 097 or teachingdep@gmail.com."
       }
     ]
   }

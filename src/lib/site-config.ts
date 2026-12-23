@@ -7,6 +7,7 @@ import { formatDrcPhone, normalizeDrcPhone, toTelHref } from "./phone";
  */
 
 const DEFAULT_PHONE = "+243989342097";
+const DEFAULT_EMAIL = "teachingdep@gmail.com";
 
 const phone = normalizeDrcPhone(process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "") ?? DEFAULT_PHONE;
 const whatsapp = normalizeDrcPhone(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "") ?? phone;
@@ -34,8 +35,8 @@ export const siteConfig = {
   phoneDisplay: formatDrcPhone(phone),
   phoneHref: toTelHref(phone),
   whatsapp,
-  /** null tant que l'e-mail n'est pas renseigné : le site affiche « [à compléter] ». */
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || null,
+  /** E-mail public : NEXT_PUBLIC_CONTACT_EMAIL, sinon l'adresse de l'agence. */
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || DEFAULT_EMAIL,
   city: "Lubumbashi",
   region: "Haut-Katanga",
   country: "RDC",

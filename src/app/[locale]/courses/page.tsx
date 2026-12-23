@@ -30,7 +30,6 @@ const FILTER_VALUES = {
   level: ["beginner", "intermediate", "advanced"],
   format: ["home", "office", "online", "group"],
   audience: ["pupils", "students", "professionals", "companies"],
-  duration: ["short", "medium", "long"],
 } as const;
 
 type FilterKey = keyof typeof FILTER_VALUES;
@@ -50,7 +49,6 @@ const LABEL_PATH: Record<FilterKey, string> = {
   level: "Labels.tier",
   format: "Labels.filterFormat",
   audience: "Labels.audience",
-  duration: "Labels.duration",
 };
 
 export default async function CatalogPage({
@@ -67,7 +65,6 @@ export default async function CatalogPage({
     level: pick("level", sp.level),
     format: pick("format", sp.format),
     audience: pick("audience", sp.audience),
-    duration: pick("duration", sp.duration),
   };
   const rawQ = Array.isArray(sp.q) ? sp.q[0] : sp.q;
   const q = (rawQ ?? "").slice(0, 80).trim();
@@ -77,7 +74,6 @@ export default async function CatalogPage({
     tier: selected.level,
     format: selected.format,
     audience: selected.audience,
-    duration: selected.duration,
     q: q || undefined,
   };
   const courses = filterCourses(filters, locale);
@@ -97,8 +93,8 @@ export default async function CatalogPage({
           <h2 id="filtres-titre" className="sr-only">
             {t("Catalog.filtersTitle")}
           </h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
-            <div className="space-y-2 sm:col-span-2 lg:col-span-6">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="space-y-2 sm:col-span-2 lg:col-span-5">
               <Label htmlFor="q" className="text-base">
                 {t("Catalog.search")}
               </Label>

@@ -221,9 +221,6 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
           {testimonials.map((item) => (
             <li key={item.author}>
               <figure className="flex h-full flex-col rounded-xl border bg-card p-6">
-                <Badge variant="format" className="mb-3 self-start">
-                  {t("Home.sampleBadge")}
-                </Badge>
                 <QuoteIcon className="mb-2 size-6 text-copper-600" aria-hidden="true" />
                 <blockquote className="flex-1 text-navy-900">{item.quote}</blockquote>
                 <figcaption className="mt-4 text-sm text-muted-foreground">
