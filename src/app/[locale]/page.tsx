@@ -230,7 +230,6 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm text-muted-foreground">{t("Home.testimonialsNote")}</p>
       </Section>
 
       <section className="px-4 pb-14">

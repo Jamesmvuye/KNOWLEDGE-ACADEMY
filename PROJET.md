@@ -842,7 +842,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 **Ajustements demandés après la Phase 2 (2026-12-23) :**
 - `vercel.json` force le préréglage Next.js : le projet Vercel, créé quand le dépôt était vide, était en « Other » et affichait « This page doesn't exist ».
 - **Durées retirées de l'affichage** (cartes, fiches, programme, filtre « Durée » du catalogue, question FAQ « Combien d'heures… »). Les heures restent dans `src/data/` pour les devis et la planification des phases suivantes.
-- Témoignages : 6 témoignages avec des noms fictifs (ex. « Jean S. »), badge « Exemple provisoire » retiré. Une petite mention « Témoignages illustratifs » reste sous la section, par transparence envers les visiteurs, jusqu'à l'arrivée de vrais témoignages.
+- Témoignages : 6 témoignages avec des noms fictifs (ex. « Jean S. »), badge « Exemple provisoire » retiré. La mention « Témoignages illustratifs » a ensuite été retirée à la demande de l'agence (2026-12-23), qui a été informée du risque (avis fictifs présentés sans mention) ; à remplacer par de vrais témoignages dès que possible.
 - E-mail public : `teachingdep@gmail.com` (valeur par défaut dans `site-config.ts`, modifiable par `NEXT_PUBLIC_CONTACT_EMAIL`), affiché dans le pied de page, les mentions légales et la politique de confidentialité.
 - Page « À propos » réécrite : présentation, mission, ce que nous faisons, comment nous travaillons, publics, valeurs, approche. Mention « provisoire » retirée.
 - Mentions légales et confidentialité : bandeau « provisoire » et ligne « RCCM, identification nationale et numéro d'impôt : [à compléter] » retirés.
