@@ -100,7 +100,7 @@ export function DesignSystemDemos() {
                 <div key={m} className="flex items-center gap-3">
                   <RadioGroupItem value={m} id={`ds-mode-${m}`} />
                   <Label htmlFor={`ds-mode-${m}`} className="font-normal">
-                    {t(`Badges.mode.${m}`)}
+                    {t(`Labels.mode.${m}`)}
                   </Label>
                 </div>
               ))}

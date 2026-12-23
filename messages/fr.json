@@ -1,11 +1,12 @@
 {
   "Metadata": {
-    "title": "Knowledge Academy — Formations à Lubumbashi",
-    "description": "Cours de langues, bureautique et logiciels d'analyse de données à domicile, au bureau ou en ligne, à Lubumbashi."
+    "title": "Knowledge Academy — Formations à Lubumbashi : langues, bureautique, analyse de données",
+    "description": "Cours d'anglais, de chinois, formation Excel, Power BI, SPSS, QGIS… à domicile, au bureau ou en ligne à Lubumbashi. Test de niveau gratuit. Appelez le +243 989 342 097."
   },
   "Common": {
     "skipToContent": "Aller au contenu",
-    "toBeCompleted": "[à compléter]"
+    "toBeCompleted": "[à compléter]",
+    "breadcrumb": "Fil d’Ariane"
   },
   "Contact": {
     "whatsappDefault": "Bonjour Knowledge Academy, je souhaite des informations sur vos formations."
@@ -45,45 +46,15 @@
     "zonesTitle": "Communes desservies",
     "socialTitle": "Réseaux sociaux",
     "socialSoon": "Bientôt disponibles",
-    "rights": "© {year} Knowledge Academy. Tous droits réservés."
+    "rights": "© {year} Knowledge Academy. Tous droits réservés.",
+    "linksTitle": "Informations",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité"
   },
   "Floating": {
     "whatsapp": "Écrire à Knowledge Academy sur WhatsApp",
     "call": "Appeler Knowledge Academy",
     "message": "Bonjour Knowledge Academy, je vous contacte depuis la page « {page} » de votre site. "
-  },
-  "Home": {
-    "eyebrow": "Lubumbashi · Haut-Katanga",
-    "title": "Apprenez chez vous, au bureau ou en ligne, à Lubumbashi",
-    "subtitle": "Langues, bureautique et logiciels d'analyse de données, avec des formateurs qui se déplacent dans votre commune.",
-    "ctaBook": "Réserver une formation",
-    "ctaWhatsApp": "Discuter sur WhatsApp",
-    "domainsTitle": "Nos domaines",
-    "domains": {
-      "languages": "Langues",
-      "languagesText": "Anglais, espagnol, allemand et chinois, de débutant à avancé.",
-      "office": "Bureautique",
-      "officeText": "Ordinateur, Word, Excel, PowerPoint, Outlook et Google Workspace.",
-      "data": "Analyse de données",
-      "dataText": "Excel avancé, Power BI, SPSS, Stata, R, Python, KoboToolbox, QGIS…"
-    },
-    "notice": "Le site complet arrive très bientôt. En attendant, contactez-nous au <phone>{number}</phone> ou sur WhatsApp."
-  },
-  "Badges": {
-    "domain": {
-      "languages": "Langues",
-      "office": "Bureautique",
-      "data": "Analyse de données"
-    },
-    "mode": {
-      "home": "À domicile",
-      "office": "Au bureau",
-      "online": "En ligne"
-    },
-    "format": {
-      "individual": "Individuel",
-      "group": "Groupe"
-    }
   },
   "NotFound": {
     "metaTitle": "Page introuvable",
@@ -104,7 +75,10 @@
     "faq": "FAQ",
     "book": "Réserver",
     "designSystem": "Design system",
-    "other": "Site web"
+    "other": "Site web",
+    "course": "Formation",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité"
   },
   "DesignSystem": {
     "metaTitle": "Design system",
@@ -162,5 +136,529 @@
     "toastError": "Une erreur est survenue",
     "toastErrorText": "Vérifiez votre connexion et réessayez.",
     "logo": "Logo provisoire"
+  },
+  "Labels": {
+    "domain": {
+      "languages": "Langues",
+      "office": "Bureautique",
+      "data": "Analyse de données"
+    },
+    "mode": {
+      "home": "À domicile",
+      "office": "Au bureau",
+      "online": "En ligne"
+    },
+    "format": {
+      "individual": "Individuel",
+      "group": "Groupe"
+    },
+    "filterFormat": {
+      "home": "À domicile",
+      "office": "Au bureau",
+      "online": "En ligne",
+      "group": "En groupe"
+    },
+    "tier": {
+      "beginner": "Débutant",
+      "intermediate": "Intermédiaire",
+      "advanced": "Avancé"
+    },
+    "audience": {
+      "pupils": "Élèves",
+      "students": "Étudiants",
+      "professionals": "Professionnels",
+      "companies": "Entreprises"
+    },
+    "duration": {
+      "short": "Jusqu'à 12 h",
+      "medium": "13 à 30 h",
+      "long": "Plus de 30 h"
+    },
+    "level": {
+      "basic": "Base",
+      "beginner": "Débutant",
+      "intermediate": "Intermédiaire",
+      "advanced": "Avancé"
+    },
+    "formula": {
+      "general": "Langue générale",
+      "professional": "Langue professionnelle",
+      "conversation": "Conversation",
+      "school_support": "Soutien pour élèves"
+    },
+    "formulaText": {
+      "general": "Les quatre compétences (comprendre, parler, lire, écrire) pour progresser niveau par niveau.",
+      "professional": "Le vocabulaire et les situations de votre métier : réunions, courriels, présentations, négociation.",
+      "conversation": "Beaucoup d'oral pour gagner en aisance et en spontanéité.",
+      "school_support": "Pour les élèves du primaire et du secondaire : suivi du programme, devoirs, préparation des interrogations."
+    },
+    "domainsNav": "Les formations par domaine"
+  },
+  "Home": {
+    "eyebrow": "Lubumbashi · Haut-Katanga",
+    "title": "Apprenez chez vous, au bureau ou en ligne, à Lubumbashi",
+    "subtitle": "Langues, bureautique et logiciels d'analyse de données, en individuel ou en groupe, avec des formateurs qui se déplacent dans votre commune.",
+    "ctaBook": "Réserver une formation",
+    "ctaWhatsApp": "Discuter sur WhatsApp",
+    "ctaCourses": "Voir toutes les formations",
+    "domainsTitle": "Trois domaines de formation",
+    "domainsIntro": "25 formations, du niveau débutant au niveau avancé.",
+    "domainLink": "Voir les formations",
+    "domainCount": "{count} formations",
+    "strengthsTitle": "Pourquoi choisir Knowledge Academy ?",
+    "strengths": {
+      "trainers": {
+        "title": "Formateurs qualifiés",
+        "text": "Des formateurs expérimentés, choisis pour leur maîtrise du sujet et leur pédagogie."
+      },
+      "flexible": {
+        "title": "Horaires flexibles",
+        "text": "En journée, le soir ou le samedi : les séances s'adaptent à votre emploi du temps."
+      },
+      "travel": {
+        "title": "À domicile et en entreprise",
+        "text": "Le formateur se déplace chez vous ou à votre bureau, dans les 7 communes de Lubumbashi."
+      },
+      "online": {
+        "title": "Cours en ligne",
+        "text": "Suivez vos séances en visioconférence, où que vous soyez."
+      },
+      "test": {
+        "title": "Test de niveau gratuit",
+        "text": "Nous évaluons votre niveau pour vous proposer la formation qui vous convient."
+      }
+    },
+    "howTitle": "Comment ça marche ?",
+    "steps": {
+      "one": {
+        "title": "Contactez-nous",
+        "text": "Par WhatsApp, par téléphone ou via le formulaire. Si besoin, nous évaluons votre niveau gratuitement."
+      },
+      "two": {
+        "title": "Recevez une proposition",
+        "text": "Formateur, horaires, lieu et tarif adaptés à votre besoin. Le paiement se fait directement auprès de l'agence."
+      },
+      "three": {
+        "title": "Commencez vos cours",
+        "text": "À domicile, au bureau ou en ligne, avec un suivi régulier de vos progrès."
+      }
+    },
+    "audiencesTitle": "Pour qui ?",
+    "audiences": {
+      "pupils": {
+        "title": "Élèves",
+        "text": "Soutien en langues et en informatique, du primaire au secondaire, avec suivi pour les parents."
+      },
+      "students": {
+        "title": "Étudiants",
+        "text": "Langues pour les études, Word et PowerPoint pour les travaux, SPSS, Stata ou R pour le mémoire."
+      },
+      "professionals": {
+        "title": "Professionnels",
+        "text": "Anglais des affaires, Excel avancé, Power BI : des compétences directement utiles au travail."
+      },
+      "companies": {
+        "title": "Entreprises",
+        "text": "Formation du personnel sur site ou en ligne : mines, ONG, banques et PME."
+      }
+    },
+    "testimonialsTitle": "Ils nous font confiance",
+    "testimonialsNote": "Exemples provisoires : les témoignages de nos apprenants seront publiés prochainement.",
+    "sampleBadge": "Exemple provisoire",
+    "testimonials": [
+      {
+        "quote": "Le formateur vient à la maison deux fois par semaine. Mon fils a repris confiance en anglais et ses notes ont progressé.",
+        "author": "Parent d'élève, Kampemba"
+      },
+      {
+        "quote": "En quelques séances, j'ai appris à faire mes tableaux croisés et mes rapports mensuels deux fois plus vite.",
+        "author": "Assistante administrative, Lubumbashi"
+      },
+      {
+        "quote": "La formation KoboToolbox a été adaptée à notre enquête. Toute l'équipe est maintenant autonome.",
+        "author": "Chargé de suivi-évaluation, ONG"
+      }
+    ],
+    "testCtaTitle": "Quel est votre niveau ?",
+    "testCtaText": "Le test de niveau est gratuit et sans engagement. Il nous permet de vous orienter vers la bonne formation.",
+    "testCtaButton": "Passer le test de niveau"
+  },
+  "ContactBand": {
+    "title": "Une question ? Parlons-en.",
+    "text": "Appelez-nous ou écrivez-nous sur WhatsApp au {phone}. Nous répondons rapidement.",
+    "call": "Appeler",
+    "whatsapp": "WhatsApp"
+  },
+  "CourseCard": {
+    "view": "Voir la formation",
+    "hours": "{hours} h",
+    "perLevel": "par niveau"
+  },
+  "Catalog": {
+    "metaTitle": "Catalogue des formations à Lubumbashi",
+    "metaDescription": "Toutes nos formations à Lubumbashi : anglais, espagnol, allemand, chinois, Word, Excel, PowerPoint, Power BI, SPSS, Stata, R, Python, KoboToolbox, QGIS… À domicile, au bureau ou en ligne.",
+    "title": "Nos formations",
+    "intro": "Langues, bureautique et analyse de données : trouvez la formation qui vous convient, à domicile, au bureau ou en ligne.",
+    "filtersTitle": "Filtrer les formations",
+    "search": "Rechercher",
+    "searchPlaceholder": "Ex. : Excel, anglais, SPSS…",
+    "domain": "Domaine",
+    "level": "Niveau",
+    "format": "Format",
+    "audience": "Public",
+    "duration": "Durée",
+    "all": "Tous",
+    "apply": "Afficher les résultats",
+    "reset": "Effacer les filtres",
+    "results": "{count, plural, =0 {Aucune formation} one {# formation} other {# formations}}",
+    "emptyTitle": "Aucune formation ne correspond à votre recherche",
+    "emptyText": "Essayez d'autres filtres, ou décrivez-nous votre besoin sur WhatsApp : nous trouverons une solution.",
+    "otherDomains": "Autres domaines"
+  },
+  "Course": {
+    "presentation": "Présentation",
+    "keyFacts": "En bref",
+    "duration": "Durée",
+    "levels": "Niveaux",
+    "formats": "Formats",
+    "audiences": "Public",
+    "price": "Tarif indicatif",
+    "priceOnQuote": "Sur devis",
+    "priceFrom": "À partir de {price} $",
+    "priceNote": "Le tarif dépend du format (individuel ou groupe), du lieu, de la commune et du nombre d'heures. Devis gratuit sur simple demande. Le paiement se fait directement auprès de l'agence.",
+    "hoursTotal": "{hours} heures",
+    "objectivesTitle": "Objectifs",
+    "programTitle": "Programme",
+    "moduleHours": "{hours} h",
+    "formulasTitle": "Formules proposées",
+    "prerequisitesTitle": "Prérequis",
+    "faqTitle": "Questions fréquentes",
+    "ctaTitle": "Intéressé(e) par cette formation ?",
+    "ctaText": "Réservez ou posez vos questions : nous vous répondons rapidement.",
+    "book": "Réserver",
+    "whatsapp": "Demander sur WhatsApp",
+    "call": "Appeler",
+    "whatsappMessage": "Bonjour Knowledge Academy, je suis intéressé(e) par la formation « {course} ». ",
+    "relatedTitle": "Formations du même domaine"
+  },
+  "Companies": {
+    "metaTitle": "Formation du personnel en entreprise à Lubumbashi",
+    "metaDescription": "Formation des employés sur site ou en ligne à Lubumbashi : anglais, chinois, Excel, Power BI, SPSS, KoboToolbox… pour les entreprises minières, ONG, banques et PME. Devis gratuit.",
+    "eyebrow": "Entreprises et organisations",
+    "title": "Formez vos équipes, sur site ou en ligne",
+    "intro": "Nous concevons des formations adaptées à vos métiers et à vos horaires, pour un ou plusieurs employés, dans vos locaux à Lubumbashi ou en visioconférence.",
+    "ctaQuote": "Demander un devis",
+    "offerTitle": "Une formation à votre mesure",
+    "offer": {
+      "onsite": {
+        "title": "Dans vos locaux",
+        "text": "Le formateur se déplace dans vos bureaux ou sur votre site : aucun déplacement pour vos équipes."
+      },
+      "online": {
+        "title": "En ligne",
+        "text": "Pour les équipes dispersées ou les horaires décalés, en visioconférence."
+      },
+      "custom": {
+        "title": "Programme sur mesure",
+        "text": "Nous partons de vos besoins, de vos documents et de vos outils pour construire le programme."
+      },
+      "followup": {
+        "title": "Suivi et comptes rendus",
+        "text": "Présences et progression de chaque participant, communiquées au service RH."
+      }
+    },
+    "sectorsTitle": "Les secteurs que nous accompagnons",
+    "sectors": {
+      "mining": {
+        "title": "Entreprises minières",
+        "text": "Anglais et chinois de chantier et de réunion, Excel et Power BI pour le suivi de production."
+      },
+      "ngo": {
+        "title": "ONG et projets",
+        "text": "KoboToolbox, ODK, SPSS, Power BI et QGIS pour la collecte, l'analyse et le suivi-évaluation."
+      },
+      "bank": {
+        "title": "Banques et finance",
+        "text": "Excel avancé, Power Query, Power BI et anglais professionnel."
+      },
+      "sme": {
+        "title": "PME et commerces",
+        "text": "Bureautique, Excel pour la gestion, Google Workspace et anglais commercial."
+      }
+    },
+    "languagesTitle": "Anglais et chinois : un atout avec vos partenaires étrangers",
+    "languagesText": "Au Haut-Katanga, beaucoup d'entreprises travaillent avec des partenaires anglophones et chinois. Des équipes qui comprennent leurs interlocuteurs, c'est moins d'erreurs, des réunions plus efficaces et de meilleures relations.",
+    "languagesPoints": [
+      "Anglais des réunions, des rapports et des courriels",
+      "Chinois de base pour le chantier, la logistique et les achats",
+      "Programmes centrés sur le vocabulaire de votre secteur"
+    ],
+    "formTitle": "Demander un devis",
+    "formIntro": "Décrivez votre besoin : nous vous envoyons une proposition gratuite. Le paiement se fait directement auprès de l'agence, sans paiement en ligne."
+  },
+  "Students": {
+    "metaTitle": "Soutien scolaire en langues et en informatique à Lubumbashi",
+    "metaDescription": "Cours à domicile pour élèves du primaire et du secondaire à Lubumbashi : anglais, espagnol, allemand, chinois et informatique. Suivi et comptes rendus pour les parents.",
+    "eyebrow": "Élèves et parents",
+    "title": "Soutien scolaire à domicile, en langues et en informatique",
+    "intro": "Pour les élèves du primaire et du secondaire : un formateur vient à la maison pour accompagner votre enfant, à son rythme.",
+    "languagesTitle": "Langues",
+    "languagesText": "Anglais, espagnol, allemand ou chinois : le formateur suit le programme de la classe, explique les leçons et aide à préparer les interrogations et examens.",
+    "computingTitle": "Informatique",
+    "computingText": "Prise en main de l'ordinateur, Word, Excel, PowerPoint et Internet en sécurité : des compétences utiles pour l'école et pour plus tard.",
+    "homeTitle": "Cours à domicile",
+    "homeText": "Pas de déplacement pour votre enfant : le formateur vient chez vous, dans les 7 communes de Lubumbashi. Cours en ligne également possibles.",
+    "parentsTitle": "Ce qui rassure les parents",
+    "parents": [
+      {
+        "title": "Un suivi régulier",
+        "text": "Vous savez ce qui a été travaillé et comment votre enfant progresse."
+      },
+      {
+        "title": "Des comptes rendus",
+        "text": "Après les séances, le formateur résume le contenu vu, les devoirs et ses remarques."
+      },
+      {
+        "title": "Un formateur attitré",
+        "text": "Le même formateur suit votre enfant pour créer une relation de confiance."
+      },
+      {
+        "title": "Des horaires adaptés",
+        "text": "Après l'école, le soir ou le samedi, selon votre organisation familiale."
+      }
+    ],
+    "levelsTitle": "Du primaire au secondaire",
+    "levelsText": "Les séances s'adaptent à l'âge et au niveau de l'élève : découverte ludique pour les plus jeunes, préparation des examens pour les plus grands.",
+    "cta": "Réserver pour mon enfant"
+  },
+  "About": {
+    "metaTitle": "À propos de Knowledge Academy",
+    "metaDescription": "Knowledge Academy, agence de formation à Lubumbashi : langues, bureautique et analyse de données, à domicile, au bureau ou en ligne.",
+    "title": "À propos de Knowledge Academy",
+    "provisional": "Contenu provisoire, en cours de rédaction.",
+    "missionTitle": "Notre mission",
+    "missionText": "Rendre la formation accessible à tous à Lubumbashi, en apportant des compétences utiles — langues, informatique et analyse de données — là où se trouvent les apprenants : à la maison, au bureau ou en ligne.",
+    "valuesTitle": "Nos valeurs",
+    "values": [
+      {
+        "title": "Exigence",
+        "text": "Des formateurs compétents et des programmes structurés, pour des progrès concrets."
+      },
+      {
+        "title": "Proximité",
+        "text": "Nous venons à vous et nous restons joignables, notamment sur WhatsApp."
+      },
+      {
+        "title": "Flexibilité",
+        "text": "Horaires, lieu, rythme et programme s'adaptent à chaque apprenant."
+      },
+      {
+        "title": "Respect",
+        "text": "Écoute, bienveillance et confidentialité dans chaque formation."
+      }
+    ],
+    "approachTitle": "Notre approche",
+    "approachText": "Chaque formation commence par un échange pour comprendre vos objectifs et, si besoin, par un test de niveau gratuit. Les séances sont pratiques, centrées sur des cas réels, et le formateur suit vos progrès tout au long du parcours."
+  },
+  "ContactPage": {
+    "metaTitle": "Contact — Knowledge Academy Lubumbashi",
+    "metaDescription": "Contactez Knowledge Academy à Lubumbashi : téléphone et WhatsApp +243 989 342 097. Formations à domicile, au bureau et en ligne.",
+    "title": "Contactez-nous",
+    "intro": "Le moyen le plus rapide : WhatsApp ou un appel. Vous pouvez aussi remplir le formulaire ci-dessous.",
+    "phoneTitle": "Téléphone",
+    "whatsappTitle": "WhatsApp",
+    "hoursTitle": "Horaires",
+    "hours": "Lundi à samedi : 8 h – 18 h",
+    "hoursNote": "Horaires à confirmer",
+    "zoneTitle": "Zone desservie",
+    "zoneText": "Lubumbashi et ses communes : {communes}. Cours en ligne partout.",
+    "mapTitle": "Lubumbashi",
+    "mapButton": "Afficher la carte",
+    "mapNote": "La carte ne se charge que si vous cliquez, pour économiser vos données mobiles.",
+    "mapOpen": "Ouvrir dans OpenStreetMap",
+    "mapFrameTitle": "Carte de Lubumbashi (OpenStreetMap)",
+    "formTitle": "Envoyer un message"
+  },
+  "Faq": {
+    "metaTitle": "Questions fréquentes",
+    "metaDescription": "Comment se déroulent les formations, comment payer, où ont lieu les cours… Toutes les réponses sur Knowledge Academy à Lubumbashi.",
+    "title": "Questions fréquentes",
+    "intro": "Vous ne trouvez pas votre réponse ? Écrivez-nous sur WhatsApp.",
+    "items": [
+      {
+        "question": "Comment payer ?",
+        "answer": "Aucun paiement ne se fait sur le site. Après avoir convenu de votre formation avec nous au +243 989 342 097 (appel ou WhatsApp), vous payez directement auprès de l'agence : en espèces, par Mobile Money ou par virement. Nous vous remettons un reçu."
+      },
+      {
+        "question": "Où ont lieu les cours ?",
+        "answer": "Au choix : à votre domicile, sur votre lieu de travail, ou en ligne par visioconférence. Nous nous déplaçons dans les communes de Lubumbashi, Kampemba, Kamalondo, Kenya, Katuba, Rwashi et Annexe."
+      },
+      {
+        "question": "Combien coûte une formation ?",
+        "answer": "Le tarif dépend de la formation, du format (individuel ou groupe), du lieu et du nombre d'heures. Contactez-nous pour recevoir un devis gratuit et sans engagement."
+      },
+      {
+        "question": "Comment connaître mon niveau ?",
+        "answer": "Nous proposons un test de niveau gratuit. Contactez-nous : nous évaluons votre niveau et vous orientons vers la bonne formation."
+      },
+      {
+        "question": "Puis-je choisir mes horaires ?",
+        "answer": "Oui. Les séances sont fixées selon vos disponibilités : en journée, le soir ou le samedi."
+      },
+      {
+        "question": "Les cours sont-ils individuels ou en groupe ?",
+        "answer": "Les deux sont possibles. Les cours individuels avancent à votre rythme ; les cours en groupe conviennent aux familles, aux amis ou aux équipes d'une entreprise."
+      },
+      {
+        "question": "Proposez-vous des cours pour les enfants ?",
+        "answer": "Oui : soutien en langues et en informatique pour les élèves du primaire et du secondaire, à domicile, avec un suivi pour les parents."
+      },
+      {
+        "question": "Comment se passent les cours en ligne ?",
+        "answer": "Les séances ont lieu en visioconférence (Google Meet ou Zoom). Un smartphone ou un ordinateur et une connexion Internet suffisent."
+      },
+      {
+        "question": "Que se passe-t-il si je dois annuler une séance ?",
+        "answer": "Prévenez-nous le plus tôt possible par WhatsApp ou par téléphone : la séance est reportée. Les règles précises d'annulation vous sont communiquées avec votre proposition."
+      },
+      {
+        "question": "Formez-vous les employés des entreprises ?",
+        "answer": "Oui, dans vos locaux ou en ligne, pour un ou plusieurs employés, avec un programme adapté à votre secteur. Demandez un devis depuis la page Entreprises."
+      }
+    ]
+  },
+  "PlacementTest": {
+    "metaTitle": "Test de niveau gratuit",
+    "metaDescription": "Test de niveau gratuit en anglais, espagnol, allemand, chinois, bureautique et analyse de données à Lubumbashi. Trouvez la formation adaptée à votre niveau.",
+    "eyebrow": "Gratuit et sans engagement",
+    "title": "Test de niveau gratuit",
+    "intro": "Avant de commencer, nous évaluons votre niveau pour vous proposer la formation et le rythme qui vous conviennent.",
+    "howTitle": "Comment ça se passe ?",
+    "steps": [
+      {
+        "title": "Contactez-nous",
+        "text": "Indiquez-nous sur WhatsApp la langue ou le logiciel qui vous intéresse."
+      },
+      {
+        "title": "Évaluation",
+        "text": "Quelques questions et un court échange avec un formateur, en ligne ou par téléphone."
+      },
+      {
+        "title": "Recommandation",
+        "text": "Nous vous indiquons votre niveau et la formation la plus adaptée."
+      }
+    ],
+    "domainsTitle": "Pour quelles formations ?",
+    "domainsText": "Langues (anglais, espagnol, allemand, chinois — niveaux A1 à C2 ou débutant à avancé), bureautique (Word, Excel…) et logiciels d'analyse de données (Excel, Power BI, SPSS…).",
+    "soon": "Bientôt : le test de niveau en ligne, directement sur ce site.",
+    "cta": "Demander mon test sur WhatsApp",
+    "whatsappMessage": "Bonjour Knowledge Academy, je souhaite passer le test de niveau gratuit pour : "
+  },
+  "Book": {
+    "metaTitle": "Réserver une formation",
+    "metaDescription": "Réservez votre formation à Lubumbashi : langues, bureautique, analyse de données, à domicile, au bureau ou en ligne. Réponse rapide sur WhatsApp.",
+    "title": "Réserver une formation",
+    "intro": "Remplissez ce court formulaire : il ouvre WhatsApp avec votre demande prête à envoyer. Nous vous répondons pour confirmer le formateur, les horaires et le tarif.",
+    "payNote": "Aucun paiement en ligne : vous payez directement auprès de l'agence (espèces, Mobile Money ou virement) après confirmation."
+  },
+  "Forms": {
+    "name": "Nom complet",
+    "phone": "Téléphone ou WhatsApp",
+    "phoneHint": "Ex. : 0989 342 097 ou +243 989 342 097",
+    "phoneInvalid": "Numéro invalide : saisissez un numéro congolais (ex. 0989 342 097).",
+    "required": "Ce champ est obligatoire.",
+    "email": "E-mail",
+    "optional": "facultatif",
+    "subject": "Sujet",
+    "message": "Message",
+    "messagePlaceholder": "Votre question ou votre besoin…",
+    "choose": "Choisir…",
+    "company": "Entreprise ou organisation",
+    "jobTitle": "Votre fonction",
+    "sector": "Secteur",
+    "sectors": {
+      "mining": "Mines",
+      "ngo": "ONG / projet",
+      "bank": "Banque / finance",
+      "sme": "PME / commerce",
+      "other": "Autre"
+    },
+    "coursesWanted": "Formation(s) souhaitée(s)",
+    "coursesWantedPlaceholder": "Ex. : anglais professionnel, Excel avancé…",
+    "participants": "Nombre de participants",
+    "mode": "Lieu de la formation",
+    "commune": "Commune",
+    "landmark": "Quartier et point de repère",
+    "landmarkPlaceholder": "Ex. : avenue Kasaï, près de l'église…",
+    "course": "Formation",
+    "forWhom": "Pour qui ?",
+    "forWhomOptions": {
+      "self": "Pour moi",
+      "child": "Pour mon enfant",
+      "employees": "Pour des employés"
+    },
+    "format": "Individuel ou groupe",
+    "schedule": "Jours et horaires souhaités",
+    "schedulePlaceholder": "Ex. : mardi et jeudi après 17 h",
+    "submit": "Envoyer sur WhatsApp",
+    "submitNote": "Le bouton ouvre WhatsApp avec votre message prêt à envoyer. Rien n'est enregistré sur ce site.",
+    "errorSummary": "Merci de corriger les champs signalés.",
+    "waContact": "Bonjour Knowledge Academy, je vous écris depuis le formulaire de contact du site.",
+    "waQuote": "Bonjour Knowledge Academy, nous souhaitons recevoir un devis de formation.",
+    "waBook": "Bonjour Knowledge Academy, je souhaite réserver une formation."
+  },
+  "Legal": {
+    "metaTitle": "Mentions légales",
+    "title": "Mentions légales",
+    "provisional": "Version provisoire : certaines informations seront complétées avant l'ouverture officielle du site.",
+    "sections": [
+      {
+        "title": "Éditeur du site",
+        "text": "Knowledge Academy, agence de formation, Lubumbashi, Haut-Katanga, République démocratique du Congo. Téléphone et WhatsApp : +243 989 342 097. E-mail : [à compléter]. RCCM, identification nationale et numéro d'impôt : [à compléter]."
+      },
+      {
+        "title": "Hébergement",
+        "text": "Le site est hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (vercel.com)."
+      },
+      {
+        "title": "Propriété intellectuelle",
+        "text": "Les textes, le logo et la présentation du site appartiennent à Knowledge Academy. Toute reproduction sans autorisation est interdite. Les noms de logiciels cités (Microsoft, Google, Power BI, SPSS, Stata, Tableau, etc.) appartiennent à leurs propriétaires respectifs."
+      },
+      {
+        "title": "Paiements",
+        "text": "Aucun paiement n'est effectué sur ce site. Les prestations sont réglées directement auprès de l'agence (espèces, Mobile Money ou virement)."
+      },
+      {
+        "title": "Contact",
+        "text": "Pour toute question concernant le site : +243 989 342 097 (téléphone et WhatsApp)."
+      }
+    ]
+  },
+  "Privacy": {
+    "metaTitle": "Politique de confidentialité",
+    "title": "Politique de confidentialité",
+    "provisional": "Version provisoire, qui sera complétée lors de l'ouverture des espaces personnels.",
+    "sections": [
+      {
+        "title": "Ce que nous collectons",
+        "text": "À ce stade, ce site n'enregistre aucune donnée personnelle. Les formulaires ouvrent simplement WhatsApp avec votre message : c'est vous qui choisissez de l'envoyer."
+      },
+      {
+        "title": "Données échangées par WhatsApp ou par téléphone",
+        "text": "Les informations que vous nous communiquez (nom, téléphone, besoin de formation, adresse et point de repère pour les cours à domicile) servent uniquement à organiser votre formation. Elles ne sont jamais vendues ni cédées."
+      },
+      {
+        "title": "Élèves mineurs",
+        "text": "Les informations concernant un élève mineur sont communiquées par son parent ou son tuteur et utilisées uniquement pour son suivi pédagogique."
+      },
+      {
+        "title": "Mesure d'audience et cookies",
+        "text": "Ce site n'utilise pas de cookies publicitaires. Un cookie technique peut mémoriser la langue choisie (français ou anglais)."
+      },
+      {
+        "title": "Vos droits",
+        "text": "Vous pouvez demander à consulter, corriger ou supprimer vos informations en nous contactant au +243 989 342 097."
+      }
+    ]
   }
 }

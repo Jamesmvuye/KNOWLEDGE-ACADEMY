@@ -1,5 +1,6 @@
 import { MailIcon, MapPinIcon, PhoneIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { siteConfig } from "@/lib/site-config";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { Logo } from "./logo";
@@ -101,9 +102,28 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-white/15">
-        <p className="mx-auto max-w-6xl px-4 py-5 text-xs text-white/75">
-          {t("Footer.rights", { year })}
-        </p>
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-5 text-xs text-white/75 sm:flex-row sm:items-center sm:justify-between">
+          <p>{t("Footer.rights", { year })}</p>
+          <nav aria-label={t("Footer.linksTitle")}>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2">
+              <li>
+                <Link href="/faq" className={`${linkClass} inline-block py-2 text-sm`}>
+                  {t("Nav.faq")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/legal" className={`${linkClass} inline-block py-2 text-sm`}>
+                  {t("Footer.legal")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/privacy" className={`${linkClass} inline-block py-2 text-sm`}>
+                  {t("Footer.privacy")}
+                </Link>
+              </li>
+            </ul>
+          </nav>
+        </div>
       </div>
     </footer>
   );

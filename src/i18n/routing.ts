@@ -11,6 +11,11 @@ export const routing = defineRouting({
   pathnames: {
     "/": "/",
     "/courses": { fr: "/formations", en: "/courses" },
+    "/courses/[domain]": { fr: "/formations/[domain]", en: "/courses/[domain]" },
+    "/courses/[domain]/[course]": {
+      fr: "/formations/[domain]/[course]",
+      en: "/courses/[domain]/[course]",
+    },
     "/companies": { fr: "/entreprises", en: "/companies" },
     "/students": { fr: "/eleves", en: "/students" },
     "/placement-test": { fr: "/test-de-niveau", en: "/placement-test" },
@@ -18,6 +23,8 @@ export const routing = defineRouting({
     "/contact": "/contact",
     "/faq": "/faq",
     "/book": { fr: "/reserver", en: "/book" },
+    "/legal": { fr: "/mentions-legales", en: "/legal-notice" },
+    "/privacy": { fr: "/confidentialite", en: "/privacy" },
     "/design-system": "/design-system",
   },
 });

@@ -3,8 +3,8 @@
 > Document de référence du projet. **À relire au début de chaque phase** et **à mettre à jour à la fin de chaque phase** (section « Journal des phases »).
 > Dernière mise à jour : 2026-12-23 (fin de la Phase 1).
 
-> **État actuel : Phase 1 terminée** (initialisation, design system, layout, FR/EN, PWA de base).
-> Phases 2 à 9 : cadrées, en attente de validation. Prochaine étape : valider le plan de la Phase 2 (décisions D2.x de la [section 10](#10-questions-et-décisions-en-attente)).
+> **État actuel : Phase 2 terminée** (site vitrine public FR/EN : 25 formations, catalogue filtrable, pages Entreprises, Élèves, Contact, FAQ, SEO local).
+> Phases 3 à 9 : cadrées, en attente de validation. Prochaine étape : valider le schéma de la Phase 3 (décisions D3.x de la [section 10](#10-questions-et-décisions-en-attente)).
 
 ---
 
@@ -516,7 +516,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 | Phase | Titre | Statut |
 |---|---|---|
 | 1 | Initialisation et design system | ✅ **Terminée** (2026-12-23) |
-| 2 | Site vitrine public | Plan présenté, **en attente de validation** |
+| 2 | Site vitrine public | ✅ **Terminée** (2026-12-23) |
 | 3 | Base de données et authentification | Schéma présenté, **en attente de validation** |
 | 4 | Test de niveau et réservation | Parcours présenté, **en attente de validation** |
 | 5 | Devis, suivi des paiements hors ligne et factures | Plan présenté, **en attente de validation** |
@@ -779,6 +779,66 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 - Mesure Lighthouse sur un vrai Android : à faire une fois le site vitrine en ligne (Phase 2), puis en Phase 9.
 - E-mail public, réseaux sociaux, nom de domaine : à renseigner dans les variables d'environnement Vercel dès qu'ils existent.
 
+### Phase 2 — Site vitrine public (2026-12-23)
+
+**Fait :**
+- **Catalogue statique** (`src/data/`) : **25 formations** structurées comme le schéma §6.3 :
+  - 4 langues (anglais, espagnol, allemand, chinois mandarin), niveaux A1 à C2 (débutant à avancé pour le chinois), 4 formules ;
+  - 10 en bureautique (initiation, Windows, Internet, Word, Excel base / intermédiaire / avancé, PowerPoint, Outlook, Google Workspace) ;
+  - 11 en analyse de données (Excel pour l'analyse, Power BI, Tableau, SPSS, Stata, R, Python, Epi Info, KoboToolbox, ODK, QGIS) ;
+  - pour chacune : objectifs, programme par module (heures), prérequis, durée, formats, publics, FAQ, mots-clés FR/EN.
+- **Pages FR et EN**, avec URL traduites :
+
+  | Page | FR | EN |
+  |---|---|---|
+  | Accueil | `/` | `/en` |
+  | Catalogue (filtres domaine, niveau, format, public, durée + recherche) | `/formations` | `/en/courses` |
+  | Domaine | `/formations/langues` | `/en/courses/languages` |
+  | Fiche formation | `/formations/langues/anglais` | `/en/courses/languages/english` |
+  | Entreprises (+ demande de devis) | `/entreprises` | `/en/companies` |
+  | Élèves | `/eleves` | `/en/students` |
+  | Test de niveau (information) | `/test-de-niveau` | `/en/placement-test` |
+  | Réserver (formulaire) | `/reserver` | `/en/book` |
+  | À propos (provisoire) | `/a-propos` | `/en/about` |
+  | Contact (formulaire, carte, horaires) | `/contact` | `/en/contact` |
+  | FAQ (dont « Comment payer ? ») | `/faq` | `/en/faq` |
+  | Mentions légales, confidentialité (provisoires) | `/mentions-legales`, `/confidentialite` | `/en/legal-notice`, `/en/privacy` |
+
+- **Accueil complet** : accroche, 3 domaines, 5 atouts, 3 étapes, 4 publics, 3 témoignages marqués « Exemple provisoire », appel vers le test de niveau, bandeau de contact.
+- **Fiche formation** : boutons « Réserver » (formation présélectionnée), « Demander sur WhatsApp » (message prérempli avec le nom de la formation) et « Appeler » ; encadré « En bref » ; tarif « Sur devis » ; formations du même domaine.
+- **Formulaires** contact, devis entreprise et réservation : validation (champs obligatoires, numéro RDC), puis ouverture de WhatsApp avec le message prêt. Rien n'est enregistré.
+- **SEO local** :
+  - titre, description, canonique, `hreflang` (fr, en, x-default) et Open Graph sur chaque page ;
+  - image de partage `public/og-image.png` (`npm run og-image`) ;
+  - données structurées : EducationalOrganization + LocalBusiness (accueil, contact), Course, BreadcrumbList, FAQPage ;
+  - `sitemap.xml` (78 adresses, avec équivalents de langue) et `robots.txt`.
+- Pied de page : liens FAQ, mentions légales, confidentialité. Sélecteur de langue qui traduit aussi les slugs des formations.
+- **Tests** : 32 au vert, dont 10 sur le catalogue et un **test de garde** qui refuse toute mention de certificat, d'attestation, de diplôme, de recrutement de formateurs ou de paiement en ligne.
+- Vérifications : `typecheck`, `lint`, `test`, `build` (87 pages statiques) ; toutes les pages testées en production locale (200 en FR et EN, 404 pour un slug de la mauvaise langue ou du mauvais domaine).
+
+**Fichiers clés :**
+- Données : `src/data/formations.ts`, `src/data/formations/` (`langues.ts`, `bureautique.ts`, `analyse.ts`), `src/data/types.ts`, `src/data/slugs.ts`
+- Pages : `src/app/[locale]/` (`page.tsx`, `courses/`, `companies/`, `students/`, `placement-test/`, `book/`, `about/`, `contact/`, `faq/`, `legal/`, `privacy/`), `src/app/sitemap.ts`, `src/app/robots.ts`
+- Composants : `src/components/shared/` (en-tête de page, carte formation, FAQ, fil d'Ariane, bandeau contact, carte OSM, JSON-LD), `src/components/forms/`
+- SEO : `src/lib/seo.ts` ; textes : `messages/*.json`
+
+**Décisions prises :**
+- D2.1 à D2.7 validées (voir §10.2).
+- Le catalogue se filtre avec un simple formulaire GET (`?domain=&level=&format=&audience=&duration=&q=`) rendu côté serveur : **aucun JavaScript** pour les filtres, et les liens filtrés se partagent. Cette page est donc rendue à la demande ; toutes les autres sont statiques.
+- Recherche insensible aux accents (« geographique » trouve QGIS).
+- Listes déroulantes **natives** dans les formulaires (plus légères que le Select Radix, meilleures sur mobile).
+- Le namespace de traduction `Badges` est renommé `Labels` (libellés partagés : domaines, formats, niveaux, publics…).
+- **Poids** inchangé : JavaScript ≈ 211 à 214 Ko en gzip selon la page (≈ 183 Ko en Brotli), HTML 12 à 20 Ko en gzip.
+- Aucune donnée structurée d'avis (`Review`) tant que les témoignages sont provisoires.
+
+**Points en suspens :**
+- Textes provisoires (À propos, témoignages, pages légales) à remplacer par les textes de l'agence ; RCCM, ID national, NIF et e-mail « [à compléter] ».
+- Horaires « à confirmer » ; adresse physique de l'agence (Q7) pour la carte et les données structurées.
+- Grille de tarifs (Q4) : les fiches affichent « Sur devis » d'ici là.
+- Définir `NEXT_PUBLIC_SITE_URL` sur Vercel dès que le nom de domaine existe, pour des URL canoniques et un sitemap définitifs.
+- Après la mise en ligne : déclarer le sitemap dans Google Search Console, créer la fiche Google Business Profile, mesurer Lighthouse sur un vrai Android.
+- Sous Windows, lancer `npm test` depuis PowerShell : depuis Git Bash, la lettre du lecteur change de casse (`C:` / `c:`) et Vitest charge deux fois son moteur (erreur « Cannot read properties of undefined (reading 'config') »).
+
 ---
 
 ## 10. Questions et décisions en attente
@@ -826,13 +886,13 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 | D1.2 | ✅ Validée : Vitest dès la Phase 1, Playwright en Phase 9. |
 | D1.3 | ✅ Dépôt créé et poussé sur `github.com/Jamesmvuye/KNOWLEDGE-ACADEMY` (2026-12-20). Reste à valider : une branche par phase, commit en fin de phase. |
 | D1.4 | ✅ Validée : police Inter. |
-| D2.1 | Formulaires de la Phase 2 → WhatsApp prérempli (enregistrement en base en Phase 3). |
-| D2.2 | Tarifs « à confirmer » tant que la grille n'est pas fournie. |
-| D2.3 | Distinguer « Excel avancé » (bureautique) et « Excel pour l'analyse de données » (TCD, Power Query). |
-| D2.4 | « Réserver » et « Test de niveau » → WhatsApp et page d'information jusqu'à la Phase 4. |
-| D2.5 | Carte OpenStreetMap chargée au clic. |
-| D2.6 | Horaires « Lundi–samedi, 8 h–18 h (à confirmer) ». |
-| D2.7 | Pages légales provisoires dès la Phase 2. |
+| D2.1 | ✅ Validée (2026-12-23) : formulaires de la Phase 2 → WhatsApp prérempli (enregistrement en base en Phase 3). |
+| D2.2 | ✅ Validée : tarifs affichés « Sur devis » tant que la grille n'est pas fournie (`priceFromUsd: null`). |
+| D2.3 | ✅ Validée : « Excel avancé » (bureautique) distinct d'« Excel pour l'analyse de données » (TCD, Power Query). |
+| D2.4 | ✅ Validée : « Réserver » et « Test de niveau » → WhatsApp et page d'information jusqu'à la Phase 4. |
+| D2.5 | ✅ Validée : carte OpenStreetMap chargée au clic. |
+| D2.6 | ✅ Validée : horaires « Lundi–samedi, 8 h–18 h (à confirmer) ». |
+| D2.7 | ✅ Validée : pages légales provisoires (`/mentions-legales`, `/confidentialite`). |
 | D3.1 | Tables ajoutées : `learners`, `levels`, `formulas`, `course_prices`, `class_groups`, etc. Rôle `company` au lieu de « entreprise ». |
 | D3.3 | Service d'e-mail Resend (ou Brevo) : compte à créer. |
 | D3.4 | Deux projets Supabase (dev, prod), sans Docker. |
@@ -881,6 +941,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 
 - Cadrage complet des 9 phases : contexte, stack, architecture, conventions, schéma v2, pages par rôle, plans détaillés, risques et décisions à prendre.
 - **Phase 1 (2026-12-23)** : projet initialisé, design system, en-tête, pied de page, boutons WhatsApp et appel, FR/EN, page 404, PWA de base. Voir le journal (§9).
+- **Phase 2 (2026-12-23)** : site vitrine FR/EN complet (accueil, catalogue de 25 formations, fiches, Entreprises, Élèves, Test de niveau, Réserver, À propos, Contact, FAQ, pages légales), formulaires vers WhatsApp, SEO local. Voir le journal (§9).
 
 ### 11.2 Reste à faire
 
@@ -898,7 +959,7 @@ Tableau de bord · Catalogue · Réservations (+ génération des séances) · P
 - Google Search Console, Google Business Profile.
 
 **3. Côté développement**
-- Construire les Phases 2 à 9 dans l'ordre, chacune validée puis journalisée.
+- Construire les Phases 3 à 9 dans l'ordre, chacune validée puis journalisée.
 
 **4. Avant la mise en ligne**
 - Choix de l'hébergeur commercial (Q15).

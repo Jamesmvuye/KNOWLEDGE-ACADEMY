@@ -1,6 +1,7 @@
 "use client";
 
 import { PhoneIcon } from "lucide-react";
+import { useParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { usePathname } from "@/i18n/navigation";
 import { siteConfig } from "@/lib/site-config";
@@ -16,7 +17,10 @@ import { WhatsAppIcon } from "./whatsapp-icon";
 export function FloatingActions() {
   const t = useTranslations();
   const pathname = usePathname();
-  const page = t(`Pages.${PAGE_KEYS[pathname] ?? "other"}`);
+  const params = useParams<{ domain?: string; course?: string }>();
+  // Pages de domaine et de formation : le chemin est rempli (ex. /courses/langues).
+  const key = params.course ? "course" : params.domain ? "courses" : PAGE_KEYS[pathname];
+  const page = t(`Pages.${key ?? "other"}`);
   const whatsappUrl = buildWhatsAppUrl(siteConfig.whatsapp, t("Floating.message", { page }));
 
   const base =

@@ -1,11 +1,12 @@
 {
   "Metadata": {
-    "title": "Knowledge Academy — Training in Lubumbashi",
-    "description": "Language, office software and data analysis courses at home, at your office or online, in Lubumbashi."
+    "title": "Knowledge Academy — Training in Lubumbashi: languages, office software, data analysis",
+    "description": "English and Chinese lessons, Excel, Power BI, SPSS and QGIS training… at home, at the office or online in Lubumbashi. Free placement test. Call +243 989 342 097."
   },
   "Common": {
     "skipToContent": "Skip to content",
-    "toBeCompleted": "[to be completed]"
+    "toBeCompleted": "[to be completed]",
+    "breadcrumb": "Breadcrumb"
   },
   "Contact": {
     "whatsappDefault": "Hello Knowledge Academy, I would like information about your courses."
@@ -45,45 +46,15 @@
     "zonesTitle": "Areas served",
     "socialTitle": "Social media",
     "socialSoon": "Coming soon",
-    "rights": "© {year} Knowledge Academy. All rights reserved."
+    "rights": "© {year} Knowledge Academy. All rights reserved.",
+    "linksTitle": "Information",
+    "legal": "Legal notice",
+    "privacy": "Privacy"
   },
   "Floating": {
     "whatsapp": "Message Knowledge Academy on WhatsApp",
     "call": "Call Knowledge Academy",
     "message": "Hello Knowledge Academy, I am contacting you from the \"{page}\" page of your website. "
-  },
-  "Home": {
-    "eyebrow": "Lubumbashi · Haut-Katanga",
-    "title": "Learn at home, at the office or online, in Lubumbashi",
-    "subtitle": "Languages, office software and data analysis tools, with trainers who come to your area.",
-    "ctaBook": "Book a course",
-    "ctaWhatsApp": "Chat on WhatsApp",
-    "domainsTitle": "What we teach",
-    "domains": {
-      "languages": "Languages",
-      "languagesText": "English, Spanish, German and Chinese, from beginner to advanced.",
-      "office": "Office software",
-      "officeText": "Computer basics, Word, Excel, PowerPoint, Outlook and Google Workspace.",
-      "data": "Data analysis",
-      "dataText": "Advanced Excel, Power BI, SPSS, Stata, R, Python, KoboToolbox, QGIS…"
-    },
-    "notice": "The full website is coming very soon. Meanwhile, call us on <phone>{number}</phone> or message us on WhatsApp."
-  },
-  "Badges": {
-    "domain": {
-      "languages": "Languages",
-      "office": "Office software",
-      "data": "Data analysis"
-    },
-    "mode": {
-      "home": "At home",
-      "office": "At the office",
-      "online": "Online"
-    },
-    "format": {
-      "individual": "One-to-one",
-      "group": "Group"
-    }
   },
   "NotFound": {
     "metaTitle": "Page not found",
@@ -104,7 +75,10 @@
     "faq": "FAQ",
     "book": "Book",
     "designSystem": "Design system",
-    "other": "Website"
+    "other": "Website",
+    "course": "Course",
+    "legal": "Legal notice",
+    "privacy": "Privacy"
   },
   "DesignSystem": {
     "metaTitle": "Design system",
@@ -162,5 +136,529 @@
     "toastError": "Something went wrong",
     "toastErrorText": "Check your connection and try again.",
     "logo": "Temporary logo"
+  },
+  "Labels": {
+    "domain": {
+      "languages": "Languages",
+      "office": "Office software",
+      "data": "Data analysis"
+    },
+    "mode": {
+      "home": "At home",
+      "office": "At the office",
+      "online": "Online"
+    },
+    "format": {
+      "individual": "One-to-one",
+      "group": "Group"
+    },
+    "filterFormat": {
+      "home": "At home",
+      "office": "At the office",
+      "online": "Online",
+      "group": "In a group"
+    },
+    "tier": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "audience": {
+      "pupils": "School pupils",
+      "students": "University students",
+      "professionals": "Professionals",
+      "companies": "Companies"
+    },
+    "duration": {
+      "short": "Up to 12 h",
+      "medium": "13 to 30 h",
+      "long": "Over 30 h"
+    },
+    "level": {
+      "basic": "Basics",
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "formula": {
+      "general": "General language",
+      "professional": "Professional language",
+      "conversation": "Conversation",
+      "school_support": "School support"
+    },
+    "formulaText": {
+      "general": "All four skills (listening, speaking, reading, writing), level by level.",
+      "professional": "The vocabulary and situations of your job: meetings, emails, presentations, negotiation.",
+      "conversation": "Lots of speaking practice to build fluency and confidence.",
+      "school_support": "For primary and secondary pupils: following the school syllabus, homework, test preparation."
+    },
+    "domainsNav": "Courses by area"
+  },
+  "Home": {
+    "eyebrow": "Lubumbashi · Haut-Katanga",
+    "title": "Learn at home, at the office or online, in Lubumbashi",
+    "subtitle": "Languages, office software and data analysis tools, one-to-one or in groups, with trainers who come to your neighbourhood.",
+    "ctaBook": "Book a course",
+    "ctaWhatsApp": "Chat on WhatsApp",
+    "ctaCourses": "See all courses",
+    "domainsTitle": "Three training areas",
+    "domainsIntro": "25 courses, from beginner to advanced level.",
+    "domainLink": "See the courses",
+    "domainCount": "{count} courses",
+    "strengthsTitle": "Why choose Knowledge Academy?",
+    "strengths": {
+      "trainers": {
+        "title": "Qualified trainers",
+        "text": "Experienced trainers, chosen for their subject knowledge and teaching skills."
+      },
+      "flexible": {
+        "title": "Flexible hours",
+        "text": "Daytime, evenings or Saturdays: sessions fit your schedule."
+      },
+      "travel": {
+        "title": "At home and at work",
+        "text": "The trainer comes to your home or office, in all 7 communes of Lubumbashi."
+      },
+      "online": {
+        "title": "Online lessons",
+        "text": "Attend your sessions by video call, wherever you are."
+      },
+      "test": {
+        "title": "Free placement test",
+        "text": "We assess your level to recommend the course that suits you."
+      }
+    },
+    "howTitle": "How does it work?",
+    "steps": {
+      "one": {
+        "title": "Contact us",
+        "text": "By WhatsApp, phone or the form. If needed, we assess your level for free."
+      },
+      "two": {
+        "title": "Get a proposal",
+        "text": "Trainer, schedule, place and price tailored to your needs. You pay the agency directly."
+      },
+      "three": {
+        "title": "Start learning",
+        "text": "At home, at the office or online, with regular progress follow-up."
+      }
+    },
+    "audiencesTitle": "Who is it for?",
+    "audiences": {
+      "pupils": {
+        "title": "School pupils",
+        "text": "Support in languages and computing, primary to secondary, with follow-up for parents."
+      },
+      "students": {
+        "title": "University students",
+        "text": "Languages for your studies, Word and PowerPoint for assignments, SPSS, Stata or R for your thesis."
+      },
+      "professionals": {
+        "title": "Professionals",
+        "text": "Business English, advanced Excel, Power BI: skills you can use at work straight away."
+      },
+      "companies": {
+        "title": "Companies",
+        "text": "Staff training on site or online: mining, NGOs, banks and SMEs."
+      }
+    },
+    "testimonialsTitle": "What learners say",
+    "testimonialsNote": "Provisional examples: testimonials from our learners will be published soon.",
+    "sampleBadge": "Provisional example",
+    "testimonials": [
+      {
+        "quote": "The trainer comes to our home twice a week. My son has regained confidence in English and his marks have improved.",
+        "author": "Parent, Kampemba"
+      },
+      {
+        "quote": "In a few sessions I learned to build pivot tables and produce my monthly reports twice as fast.",
+        "author": "Administrative assistant, Lubumbashi"
+      },
+      {
+        "quote": "The KoboToolbox training was adapted to our survey. The whole team is now autonomous.",
+        "author": "M&E officer, NGO"
+      }
+    ],
+    "testCtaTitle": "What is your level?",
+    "testCtaText": "The placement test is free with no commitment. It helps us point you to the right course.",
+    "testCtaButton": "Take the placement test"
+  },
+  "ContactBand": {
+    "title": "A question? Let's talk.",
+    "text": "Call us or message us on WhatsApp at {phone}. We reply quickly.",
+    "call": "Call",
+    "whatsapp": "WhatsApp"
+  },
+  "CourseCard": {
+    "view": "View course",
+    "hours": "{hours} h",
+    "perLevel": "per level"
+  },
+  "Catalog": {
+    "metaTitle": "Course catalogue in Lubumbashi",
+    "metaDescription": "All our courses in Lubumbashi: English, Spanish, German, Chinese, Word, Excel, PowerPoint, Power BI, SPSS, Stata, R, Python, KoboToolbox, QGIS… At home, at the office or online.",
+    "title": "Our courses",
+    "intro": "Languages, office software and data analysis: find the right course for you, at home, at the office or online.",
+    "filtersTitle": "Filter courses",
+    "search": "Search",
+    "searchPlaceholder": "E.g. Excel, English, SPSS…",
+    "domain": "Area",
+    "level": "Level",
+    "format": "Format",
+    "audience": "Audience",
+    "duration": "Duration",
+    "all": "All",
+    "apply": "Show results",
+    "reset": "Clear filters",
+    "results": "{count, plural, =0 {No courses} one {# course} other {# courses}}",
+    "emptyTitle": "No course matches your search",
+    "emptyText": "Try other filters, or describe your needs on WhatsApp: we will find a solution.",
+    "otherDomains": "Other areas"
+  },
+  "Course": {
+    "presentation": "Overview",
+    "keyFacts": "At a glance",
+    "duration": "Duration",
+    "levels": "Levels",
+    "formats": "Formats",
+    "audiences": "Audience",
+    "price": "Indicative price",
+    "priceOnQuote": "On quote",
+    "priceFrom": "From ${price}",
+    "priceNote": "The price depends on the format (one-to-one or group), the place, the commune and the number of hours. Free quote on request. You pay the agency directly.",
+    "hoursTotal": "{hours} hours",
+    "objectivesTitle": "Objectives",
+    "programTitle": "Programme",
+    "moduleHours": "{hours} h",
+    "formulasTitle": "Options",
+    "prerequisitesTitle": "Prerequisites",
+    "faqTitle": "Frequently asked questions",
+    "ctaTitle": "Interested in this course?",
+    "ctaText": "Book or ask your questions: we reply quickly.",
+    "book": "Book",
+    "whatsapp": "Ask on WhatsApp",
+    "call": "Call",
+    "whatsappMessage": "Hello Knowledge Academy, I am interested in the course \"{course}\". ",
+    "relatedTitle": "Other courses in this area"
+  },
+  "Companies": {
+    "metaTitle": "Corporate staff training in Lubumbashi",
+    "metaDescription": "Staff training on site or online in Lubumbashi: English, Chinese, Excel, Power BI, SPSS, KoboToolbox… for mining companies, NGOs, banks and SMEs. Free quote.",
+    "eyebrow": "Companies and organisations",
+    "title": "Train your teams, on site or online",
+    "intro": "We design training tailored to your jobs and schedules, for one or several employees, at your premises in Lubumbashi or by video call.",
+    "ctaQuote": "Request a quote",
+    "offerTitle": "Training built around you",
+    "offer": {
+      "onsite": {
+        "title": "At your premises",
+        "text": "The trainer comes to your office or site: no travel for your teams."
+      },
+      "online": {
+        "title": "Online",
+        "text": "For distributed teams or shift work, by video call."
+      },
+      "custom": {
+        "title": "Tailored programme",
+        "text": "We start from your needs, documents and tools to build the programme."
+      },
+      "followup": {
+        "title": "Follow-up and reports",
+        "text": "Attendance and progress of each participant, shared with HR."
+      }
+    },
+    "sectorsTitle": "Sectors we work with",
+    "sectors": {
+      "mining": {
+        "title": "Mining companies",
+        "text": "English and Chinese for sites and meetings, Excel and Power BI for production tracking."
+      },
+      "ngo": {
+        "title": "NGOs and projects",
+        "text": "KoboToolbox, ODK, SPSS, Power BI and QGIS for data collection, analysis and M&E."
+      },
+      "bank": {
+        "title": "Banking and finance",
+        "text": "Advanced Excel, Power Query, Power BI and professional English."
+      },
+      "sme": {
+        "title": "SMEs and retail",
+        "text": "Office software, Excel for management, Google Workspace and business English."
+      }
+    },
+    "languagesTitle": "English and Chinese: an asset with foreign partners",
+    "languagesText": "In Haut-Katanga, many companies work with English-speaking and Chinese partners. Teams who understand their counterparts make fewer mistakes, run better meetings and build stronger relationships.",
+    "languagesPoints": [
+      "English for meetings, reports and emails",
+      "Basic Chinese for sites, logistics and purchasing",
+      "Programmes focused on your sector's vocabulary"
+    ],
+    "formTitle": "Request a quote",
+    "formIntro": "Describe your needs: we send you a free proposal. You pay the agency directly — there is no online payment."
+  },
+  "Students": {
+    "metaTitle": "School support in languages and computing in Lubumbashi",
+    "metaDescription": "Home tutoring for primary and secondary pupils in Lubumbashi: English, Spanish, German, Chinese and computing. Follow-up and reports for parents.",
+    "eyebrow": "Pupils and parents",
+    "title": "Home tutoring in languages and computing",
+    "intro": "For primary and secondary pupils: a trainer comes to your home to support your child at their own pace.",
+    "languagesTitle": "Languages",
+    "languagesText": "English, Spanish, German or Chinese: the trainer follows the school syllabus, explains lessons and helps prepare for tests and exams.",
+    "computingTitle": "Computing",
+    "computingText": "Using a computer, Word, Excel, PowerPoint and safe Internet use: skills useful for school and beyond.",
+    "homeTitle": "Lessons at home",
+    "homeText": "No travel for your child: the trainer comes to you, in all 7 communes of Lubumbashi. Online lessons are also possible.",
+    "parentsTitle": "What reassures parents",
+    "parents": [
+      {
+        "title": "Regular follow-up",
+        "text": "You know what was covered and how your child is progressing."
+      },
+      {
+        "title": "Session reports",
+        "text": "After sessions, the trainer summarises the content, homework and comments."
+      },
+      {
+        "title": "A dedicated trainer",
+        "text": "The same trainer follows your child to build a relationship of trust."
+      },
+      {
+        "title": "Convenient hours",
+        "text": "After school, in the evening or on Saturdays, to suit your family."
+      }
+    ],
+    "levelsTitle": "From primary to secondary",
+    "levelsText": "Sessions adapt to the pupil's age and level: playful discovery for younger children, exam preparation for older ones.",
+    "cta": "Book for my child"
+  },
+  "About": {
+    "metaTitle": "About Knowledge Academy",
+    "metaDescription": "Knowledge Academy, a training agency in Lubumbashi: languages, office software and data analysis, at home, at the office or online.",
+    "title": "About Knowledge Academy",
+    "provisional": "Provisional content, being written.",
+    "missionTitle": "Our mission",
+    "missionText": "To make training accessible to everyone in Lubumbashi by bringing useful skills — languages, computing and data analysis — to where learners are: at home, at work or online.",
+    "valuesTitle": "Our values",
+    "values": [
+      {
+        "title": "High standards",
+        "text": "Competent trainers and structured programmes, for real progress."
+      },
+      {
+        "title": "Closeness",
+        "text": "We come to you and stay reachable, especially on WhatsApp."
+      },
+      {
+        "title": "Flexibility",
+        "text": "Schedule, place, pace and programme adapt to each learner."
+      },
+      {
+        "title": "Respect",
+        "text": "Listening, kindness and confidentiality in every course."
+      }
+    ],
+    "approachTitle": "Our approach",
+    "approachText": "Every course starts with a conversation to understand your goals and, if needed, a free placement test. Sessions are practical, based on real cases, and the trainer follows your progress throughout."
+  },
+  "ContactPage": {
+    "metaTitle": "Contact — Knowledge Academy Lubumbashi",
+    "metaDescription": "Contact Knowledge Academy in Lubumbashi: phone and WhatsApp +243 989 342 097. Training at home, at the office and online.",
+    "title": "Contact us",
+    "intro": "The fastest way: WhatsApp or a call. You can also fill in the form below.",
+    "phoneTitle": "Phone",
+    "whatsappTitle": "WhatsApp",
+    "hoursTitle": "Opening hours",
+    "hours": "Monday to Saturday: 8 am – 6 pm",
+    "hoursNote": "Hours to be confirmed",
+    "zoneTitle": "Area served",
+    "zoneText": "Lubumbashi and its communes: {communes}. Online lessons anywhere.",
+    "mapTitle": "Lubumbashi",
+    "mapButton": "Show the map",
+    "mapNote": "The map only loads when you click, to save your mobile data.",
+    "mapOpen": "Open in OpenStreetMap",
+    "mapFrameTitle": "Map of Lubumbashi (OpenStreetMap)",
+    "formTitle": "Send a message"
+  },
+  "Faq": {
+    "metaTitle": "Frequently asked questions",
+    "metaDescription": "How courses work, how to pay, where lessons take place… All the answers about Knowledge Academy in Lubumbashi.",
+    "title": "Frequently asked questions",
+    "intro": "Can't find your answer? Message us on WhatsApp.",
+    "items": [
+      {
+        "question": "How do I pay?",
+        "answer": "No payment is made on the website. Once you have agreed on your course with us at +243 989 342 097 (call or WhatsApp), you pay the agency directly: in cash, by Mobile Money or by bank transfer. We give you a receipt."
+      },
+      {
+        "question": "Where do lessons take place?",
+        "answer": "Your choice: at your home, at your workplace, or online by video call. We travel to the communes of Lubumbashi, Kampemba, Kamalondo, Kenya, Katuba, Rwashi and Annexe."
+      },
+      {
+        "question": "How much does a course cost?",
+        "answer": "The price depends on the course, the format (one-to-one or group), the place and the number of hours. Contact us for a free, no-commitment quote."
+      },
+      {
+        "question": "How do I find out my level?",
+        "answer": "We offer a free placement test. Contact us: we assess your level and recommend the right course."
+      },
+      {
+        "question": "Can I choose my schedule?",
+        "answer": "Yes. Sessions are set according to your availability: daytime, evenings or Saturdays."
+      },
+      {
+        "question": "Are lessons one-to-one or in groups?",
+        "answer": "Both are possible. One-to-one lessons move at your pace; group lessons suit families, friends or company teams."
+      },
+      {
+        "question": "Do you offer lessons for children?",
+        "answer": "Yes: support in languages and computing for primary and secondary pupils, at home, with follow-up for parents."
+      },
+      {
+        "question": "How do online lessons work?",
+        "answer": "Sessions take place by video call (Google Meet or Zoom). A smartphone or computer and an Internet connection are enough."
+      },
+      {
+        "question": "What if I need to cancel a session?",
+        "answer": "Let us know as early as possible by WhatsApp or phone: the session will be rescheduled. The exact cancellation rules are given with your proposal."
+      },
+      {
+        "question": "Do you train company employees?",
+        "answer": "Yes, at your premises or online, for one or several employees, with a programme adapted to your sector. Request a quote from the Companies page."
+      }
+    ]
+  },
+  "PlacementTest": {
+    "metaTitle": "Free placement test",
+    "metaDescription": "Free placement test in English, Spanish, German, Chinese, office software and data analysis in Lubumbashi. Find the course that matches your level.",
+    "eyebrow": "Free, no commitment",
+    "title": "Free placement test",
+    "intro": "Before you start, we assess your level to recommend the course and pace that suit you.",
+    "howTitle": "How does it work?",
+    "steps": [
+      {
+        "title": "Contact us",
+        "text": "Tell us on WhatsApp which language or software you are interested in."
+      },
+      {
+        "title": "Assessment",
+        "text": "A few questions and a short talk with a trainer, online or by phone."
+      },
+      {
+        "title": "Recommendation",
+        "text": "We tell you your level and the most suitable course."
+      }
+    ],
+    "domainsTitle": "For which courses?",
+    "domainsText": "Languages (English, Spanish, German, Chinese — levels A1 to C2 or beginner to advanced), office software (Word, Excel…) and data analysis tools (Excel, Power BI, SPSS…).",
+    "soon": "Coming soon: the online placement test, right on this website.",
+    "cta": "Request my test on WhatsApp",
+    "whatsappMessage": "Hello Knowledge Academy, I would like to take the free placement test for: "
+  },
+  "Book": {
+    "metaTitle": "Book a course",
+    "metaDescription": "Book your course in Lubumbashi: languages, office software, data analysis, at home, at the office or online. Quick reply on WhatsApp.",
+    "title": "Book a course",
+    "intro": "Fill in this short form: it opens WhatsApp with your request ready to send. We reply to confirm the trainer, schedule and price.",
+    "payNote": "No online payment: you pay the agency directly (cash, Mobile Money or bank transfer) after confirmation."
+  },
+  "Forms": {
+    "name": "Full name",
+    "phone": "Phone or WhatsApp",
+    "phoneHint": "E.g. 0989 342 097 or +243 989 342 097",
+    "phoneInvalid": "Invalid number: enter a Congolese number (e.g. 0989 342 097).",
+    "required": "This field is required.",
+    "email": "Email",
+    "optional": "optional",
+    "subject": "Subject",
+    "message": "Message",
+    "messagePlaceholder": "Your question or need…",
+    "choose": "Choose…",
+    "company": "Company or organisation",
+    "jobTitle": "Your position",
+    "sector": "Sector",
+    "sectors": {
+      "mining": "Mining",
+      "ngo": "NGO / project",
+      "bank": "Banking / finance",
+      "sme": "SME / retail",
+      "other": "Other"
+    },
+    "coursesWanted": "Course(s) wanted",
+    "coursesWantedPlaceholder": "E.g. business English, advanced Excel…",
+    "participants": "Number of participants",
+    "mode": "Training location",
+    "commune": "Commune",
+    "landmark": "Neighbourhood and landmark",
+    "landmarkPlaceholder": "E.g. Kasaï avenue, near the church…",
+    "course": "Course",
+    "forWhom": "For whom?",
+    "forWhomOptions": {
+      "self": "For me",
+      "child": "For my child",
+      "employees": "For employees"
+    },
+    "format": "One-to-one or group",
+    "schedule": "Preferred days and times",
+    "schedulePlaceholder": "E.g. Tuesday and Thursday after 5 pm",
+    "submit": "Send on WhatsApp",
+    "submitNote": "The button opens WhatsApp with your message ready to send. Nothing is stored on this website.",
+    "errorSummary": "Please correct the highlighted fields.",
+    "waContact": "Hello Knowledge Academy, I am writing from the contact form on your website.",
+    "waQuote": "Hello Knowledge Academy, we would like a training quote.",
+    "waBook": "Hello Knowledge Academy, I would like to book a course."
+  },
+  "Legal": {
+    "metaTitle": "Legal notice",
+    "title": "Legal notice",
+    "provisional": "Provisional version: some details will be completed before the official launch.",
+    "sections": [
+      {
+        "title": "Publisher",
+        "text": "Knowledge Academy, training agency, Lubumbashi, Haut-Katanga, Democratic Republic of the Congo. Phone and WhatsApp: +243 989 342 097. Email: [to be completed]. RCCM, national ID and tax numbers: [to be completed]."
+      },
+      {
+        "title": "Hosting",
+        "text": "The website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States (vercel.com)."
+      },
+      {
+        "title": "Intellectual property",
+        "text": "The texts, logo and design of the website belong to Knowledge Academy. Reproduction without permission is prohibited. Software names mentioned (Microsoft, Google, Power BI, SPSS, Stata, Tableau, etc.) belong to their respective owners."
+      },
+      {
+        "title": "Payments",
+        "text": "No payment is made on this website. Services are paid directly to the agency (cash, Mobile Money or bank transfer)."
+      },
+      {
+        "title": "Contact",
+        "text": "For any question about the website: +243 989 342 097 (phone and WhatsApp)."
+      }
+    ]
+  },
+  "Privacy": {
+    "metaTitle": "Privacy policy",
+    "title": "Privacy policy",
+    "provisional": "Provisional version, to be completed when personal accounts open.",
+    "sections": [
+      {
+        "title": "What we collect",
+        "text": "At this stage, this website does not store any personal data. The forms simply open WhatsApp with your message: you choose whether to send it."
+      },
+      {
+        "title": "Data shared by WhatsApp or phone",
+        "text": "The information you give us (name, phone, training needs, address and landmark for home lessons) is used only to organise your course. It is never sold or passed on."
+      },
+      {
+        "title": "Minor pupils",
+        "text": "Information about a minor pupil is provided by their parent or guardian and used only for their learning follow-up."
+      },
+      {
+        "title": "Analytics and cookies",
+        "text": "This website does not use advertising cookies. A technical cookie may remember your chosen language (French or English)."
+      },
+      {
+        "title": "Your rights",
+        "text": "You can ask to see, correct or delete your information by contacting us at +243 989 342 097."
+      }
+    ]
   }
 }

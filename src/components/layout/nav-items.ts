@@ -22,5 +22,7 @@ export const PAGE_KEYS: Record<string, string> = {
   "/contact": "contact",
   "/faq": "faq",
   "/book": "book",
+  "/legal": "legal",
+  "/privacy": "privacy",
   "/design-system": "designSystem",
 };

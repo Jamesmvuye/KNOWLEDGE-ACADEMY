@@ -167,9 +167,9 @@ export default function DesignSystemPage({ params }: PageProps<"/[locale]/design
             {t("DesignSystem.domainBadges")}
           </h3>
           <div className="flex flex-wrap gap-2">
-            <Badge variant="domain-languages">{t("Badges.domain.languages")}</Badge>
-            <Badge variant="domain-office">{t("Badges.domain.office")}</Badge>
-            <Badge variant="domain-data">{t("Badges.domain.data")}</Badge>
+            <Badge variant="domain-languages">{t("Labels.domain.languages")}</Badge>
+            <Badge variant="domain-office">{t("Labels.domain.office")}</Badge>
+            <Badge variant="domain-data">{t("Labels.domain.data")}</Badge>
           </div>
           <h3 className="text-sm font-semibold text-muted-foreground">
             {t("DesignSystem.levelBadges")}
@@ -185,11 +185,11 @@ export default function DesignSystemPage({ params }: PageProps<"/[locale]/design
             {t("DesignSystem.formatBadges")}
           </h3>
           <div className="flex flex-wrap gap-2">
-            <Badge variant="format">{t("Badges.mode.home")}</Badge>
-            <Badge variant="format">{t("Badges.mode.office")}</Badge>
-            <Badge variant="format">{t("Badges.mode.online")}</Badge>
-            <Badge variant="format">{t("Badges.format.individual")}</Badge>
-            <Badge variant="format">{t("Badges.format.group")}</Badge>
+            <Badge variant="format">{t("Labels.mode.home")}</Badge>
+            <Badge variant="format">{t("Labels.mode.office")}</Badge>
+            <Badge variant="format">{t("Labels.mode.online")}</Badge>
+            <Badge variant="format">{t("Labels.format.individual")}</Badge>
+            <Badge variant="format">{t("Labels.format.group")}</Badge>
           </div>
         </div>
       </section>
@@ -201,7 +201,7 @@ export default function DesignSystemPage({ params }: PageProps<"/[locale]/design
         <Card className="max-w-sm">
           <CardHeader>
             <div className="mb-2 flex gap-2">
-              <Badge variant="domain-languages">{t("Badges.domain.languages")}</Badge>
+              <Badge variant="domain-languages">{t("Labels.domain.languages")}</Badge>
               <Badge variant="level">A1 – C2</Badge>
             </div>
             <CardTitle>{t("DesignSystem.cardTitle")}</CardTitle>
@@ -217,7 +217,7 @@ export default function DesignSystemPage({ params }: PageProps<"/[locale]/design
       </section>
 
       {/* Seuls les textes des démonstrations interactives sont envoyés au navigateur. */}
-      <NextIntlClientProvider messages={pickMessages(messages, ["DesignSystem", "Badges"])}>
+      <NextIntlClientProvider messages={pickMessages(messages, ["DesignSystem", "Labels"])}>
         <DesignSystemDemos />
       </NextIntlClientProvider>
     </div>
